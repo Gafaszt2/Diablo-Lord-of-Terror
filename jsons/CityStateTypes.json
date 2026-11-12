@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Caravanserai",
+        "friendBonusUniques": ["[+20]% [Gold] [in all cities]"],
+        "allyBonusUniques": ["[+65]% [Gold] [in all cities]"],
+        "color": [255, 191, 0]
+    },
+    {
+        "name": "Necropolis",
+        "friendBonusUniques": ["[+10]% [Culture] [in all cities]","[+10]% [Science] [in all cities]"],
+        "allyBonusUniques": ["[+35]% [Culture] [in all cities]","[+35]% [Science] [in all cities]"],
+        "color": [0, 128, 255]
+    },
+    {
+        "name": "Monastery",
+        "friendBonusUniques": ["[+20]% [Faith] [in all cities]"],
+        "allyBonusUniques": ["[+65]% [Faith] [in all cities]"],
+        "color": [0, 255, 179]
+    },
+    {
+        "name": "Dungeon",
+        "friendBonusUniques": ["Provides military units every ≈[20] turns"],
+        "allyBonusUniques": ["Provides military units every ≈[17] turns"],
+        "color": [255, 0, 0]
+    }
+]

@@ -1,0 +1,521 @@
+[
+	{
+		"name": "Spectator",
+		"outerColor": [255,255,255]
+//		"innerColor": [255,255,255]
+	},
+	{
+		"name": "Tristram",
+		"leaderName": "Archbishop Lazarus",
+		"adjective": ["Tristram"],
+		"startBias": ["None"],
+		"preferredVictoryType":"Domination",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [255, 43, 43],
+		"innerColor": [5, 3, 3],
+		"uniqueName": "The Wounded Heart of Sanctuary",
+		"uniques": ["Demonic","Will not be chosen for new games"],
+		"cities": ["Tristram","Old Tristram","Cathedral Grounds","Leoric's Manor","Griswold's Forge","Adria's Hut","Cain's Study","Wirt's Camp","The Butcher's Lair","The Cursed Cellar","The Fallen Well"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "The High Heavens",
+		"leaderName": "Imperius",
+		"adjective": ["The High Heavens"],
+		"startBias": ["None"],
+		"preferredVictoryType":"Domination",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [255, 255, 255],
+		"innerColor": [0, 64, 161],
+		"uniqueName": "Eternal Light",
+		"uniques": ["Angelical","Will not be chosen for new games"],
+		"cities": ["Crystal Arch","Silver Spire","Valor's Reach","Justice's Crown","Hope's Ascent","Wisdom's Hollow","Fate's Loom","Empyrean Gate","Radiant Bastion","Celestial Vault"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "Kehjistan",
+		"personality": "High Mage Hakan I",
+		"leaderName": "Hakan I",
+		"adjective": ["Kehjistani"],
+		"startBias": ["Wastes"],
+		"preferredVictoryType":"Domination",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [52, 79, 64],
+		"innerColor": [225, 245, 234],
+		"uniqueName": "Jewel of Kehjistan",
+		"uniques": ["Nephalem","[+1 Science, +1 Food] in cities on [Wastes] tiles","[+1 Gold, +1 Food] from [Wastes] tiles [in all cities]"],
+		"cities": ["Caldeum",
+    "Kurast",
+    "Vizjun",
+    "Ureh",
+    "Alcarnus",
+    "Arcane Sanctum"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "Khanduras",
+		"personality": "King Leoric",
+		"leaderName": "King Leoric",
+		"adjective": ["Khanduran"],
+		"startBias": ["None"],
+		"preferredVictoryType":"Domination",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [217, 116, 82],
+		"innerColor": [38, 26, 22],
+		"uniqueName": "Arcane Specialists",
+		"uniques": ["Nephalem","[+1 Gold, +1 Production] from every [Temple]","[+1 Gold] from every [Shrine]"],
+		"cities": ["Tristram",
+    "New Tristram",
+    "Monastery Pass",
+    "Eastgate",
+    "King's Road",
+    "Bramwell Fortress"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "Rogues",
+		"leaderName": "Akara",
+		"personality": "High Priestess Akara",
+		"adjective": ["Sightless Eye"],
+		"startBias": ["Marsh"],
+		"preferredVictoryType":"Domination",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [224, 201, 108],
+		"innerColor": [15, 15, 14],
+		"uniqueName": "Archery",
+		"uniques": ["Nephalem","[+15]% Strength <for [Rogue] units>"],
+		"cities": ["Bastion's Keep","Craterwatch","Tharn's Hold","The Frozen Rampart","Wall of Valor","Siegepoint","Arreat's Edge","Emberwatch","The Outer Ring","Frostmarch","The Iron Breach","Sentinel's Rise"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "Arreat",
+		"leaderName": "King Bul-Kathos",
+		"personality": "King Bul-Kathos",
+		"adjective": ["Arreatians"],
+		"startBias": ["Frostbite"],
+		"preferredVictoryType":"Domination",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [66, 82, 89],
+		"innerColor": [213, 226, 232],
+		"uniqueName": "Guardians of Mount Arreat",
+		"uniques": ["Nephalem","[+1 Faith, +1 Production] from every [Frostbite]"],
+		"cities": ["Harrogath", "Sescheron", "Mount Arreat", "Westmarch Border", "Entsteig"],
+        "spyNames": ["Leah"]
+    },
+
+	{
+		"name": "The Bough",
+		"leaderName": "Abbot Oren",
+		"personality": "Abbot Oren",
+		"adjective": ["Boughens"],
+		"startBias": ["Forest"],
+		"preferredVictoryType":"Domination",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [51, 41, 89],
+		"innerColor": [156, 237, 255],
+		"uniqueName": "Ascetic Discipline",
+		"uniques": ["Nephalem","[+1 Faith] from every [Forest]","[-20]% unhappiness from the number of cities"],
+		"cities": ["The Great Bough", "Sanctuary of the Leaf", "Oaken Hermitage", "Quiet Grove", "Eastern Monastery", "Exile's Refuge", "Wandering Cloister", "Whispering Woods", "Ascetic's Rest", "Hollow Oak", "Ironwood Temple", "Forgotten Grove"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "Iron Wolves",
+		"leaderName": "Asheara",
+		"personality": "Asheara",
+		"adjective": ["Iron Wolves"],
+		"startBias": ["Wastes","Coast"],
+		"preferredVictoryType":"Domination",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [33, 17, 17],
+		"innerColor": [255, 166, 0],
+		"uniqueName": "Sellsword Contract",
+		"uniques": ["Nephalem","[+2 Gold] from each Trade Route","[Gold] cost of purchasing [Military] units [-20]%"],
+		"cities": ["Iron Wolves Encampment", "Khasim Outpost", "Asheara's Camp", "Wolf's Watch", "Twin Seas Garrison", "Borderlands Hold", "Sellsword's Rest", "Haddad's Post", "Iron Fang Fort", "Eastern Bastion", "Sandstone Barracks", "Soudeh's Outpost"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "Westmarch",
+		"leaderName": "King Justinian IV",
+		"personality": "King Justinian IV",
+		"adjective": ["Westmarchens"],
+		"startBias": ["Green Fields","Dead Fields"],
+		"preferredVictoryType":"Domination",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [25, 25, 41],
+		"innerColor": [255, 203, 107],
+		"uniqueName": "Zakarum Bastion",
+		"uniques": ["Nephalem","[+15]% Strength <for [Crusader] units>"],
+		"cities": ["Westmarch", "Duncraig", "Bramwell", "Kingsport", "Hillsfar", "Ransim", "Corvus", "Tauruk's Port", "Gideon's Court", "Westmarch Overlook", "The Wolf Gate", "Survivors' Enclave"],
+        "spyNames": ["Leah"]
+    },
+
+	////// City States
+    {
+		"name": "El'ziba",
+		"adjective": ["El'ziba"],
+		"cityStateType": "Monastery",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["El'ziba"]
+	},
+	{
+		"name": "Ascetia",
+		"adjective": ["Ascetia"],
+		"cityStateType": "Monastery",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Ascetia"]
+	},
+	{
+		"name": "Al-Aliesh",
+		"adjective": ["Al-Aliesh"],
+		"cityStateType": "Monastery",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Al-Aliesh"]
+	},
+	{
+		"name": "Ureh",
+		"adjective": ["Ureh"],
+		"cityStateType": "Monastery",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Ureh"]
+	},
+	// Dungeon
+	{
+		"name": "Forgotten Tower",
+		"adjective": ["Forgotten Tower"],
+		"cityStateType": "Dungeon",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Forgotten Tower"]
+	},
+	{
+		"name": "Bregin's Folly",
+		"adjective": ["Bregin's Folly"],
+		"cityStateType": "Dungeon",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Bregin's Folly"]
+	},
+	{
+		"name": "Forgotten Tower",
+		"adjective": ["Forgotten Tower"],
+		"cityStateType": "Dungeon",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Forgotten Tower"]
+	},
+	{
+		"name": "Iron Keep",
+		"adjective": ["Iron Keep"],
+		"cityStateType": "Dungeon",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Iron Keep"]
+	},
+	{
+		"name": "Sescheron",
+		"adjective": ["Sescheron"],
+		"cityStateType": "Dungeon",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Sescheron"]
+	},
+	// Necropolis
+	{
+		"name": "Rathma's Crypt",
+		"adjective": ["Rathma's Crypt"],
+		"cityStateType": "Necropolis",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Rathma's Crypt"]
+	},
+	{
+		"name": "Tal Rasha's Tomb",
+		"adjective": ["Tal Rasha's Tomb"],
+		"cityStateType": "Necropolis",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Tal Rasha's Tomb"]
+	},
+	{
+		"name": "Sun Mausoleum",
+		"adjective": ["Sun Mausoleum"],
+		"cityStateType": "Necropolis",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Sun Mausoleum"]
+	},
+	{
+		"name": "Kurast Necropolis",
+		"adjective": ["Kurast Necropolis"],
+		"cityStateType": "Necropolis",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Kurast Necropolis"]
+	},
+	{
+		"name": "Ancients Sepulcher",
+		"adjective": ["Ancients Sepulcher"],
+		"cityStateType": "Necropolis",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [167, 162, 216],
+		"uniques":["Nephalem"],
+		"cities": ["Ancients Sepulcher"]
+	},
+	//
+	{
+		"name": "Qasr Al-Rimal",
+		"adjective": ["Qasr Al-Rimal"],
+		"cityStateType": "Caravanserai",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [28, 69, 41],
+		"innerColor": [255, 255, 255],
+		"uniques":["Nephalem"],
+		"cities": ["Qasr Al-Rimal"]
+	},
+	{
+		"name": "Khan Al-Ghurab",
+		"adjective": ["Khan Al-Ghurab"],
+		"cityStateType": "Caravanserai",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [28, 69, 41],
+		"innerColor": [221, 255, 84],
+		"uniques":["Nephalem"],
+		"cities": ["Khan Al-Ghurab"]
+	},
+	{
+		"name": "Al-Mizan",
+		"adjective": ["Al-Mizan"],
+		"cityStateType": "Caravanserai",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [28, 69, 41],
+		"innerColor": [109, 222, 180],
+		"uniques":["Nephalem"],
+		"cities": ["Al-Mizan"]
+	},
+	{
+		"name": "Qasr Al-Qamar",
+		"adjective": ["Qasr Al-Qamar"],
+		"cityStateType": "Caravanserai",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [28, 69, 41],
+		"innerColor": [255, 255, 255],
+		"uniques":["Nephalem"],
+		"cities": ["Qasr Al-Qamar"]
+	},
+	{
+		"name": "Khan Al-Nuhas",
+		"adjective": ["Khan Al-Nuhas"],
+		"cityStateType": "Caravanserai",
+
+		"declaringWar": "You leave us no choice. War it must be.",
+		"attacked": "Very well, this shall not be forgotten.",
+		"defeated": "Perhaps now we will find peace in death...",
+		"outerColor": [28, 69, 41],
+		"innerColor": [221, 255, 84],
+		"uniques":["Nephalem"],
+		"cities": ["Khan Al-Nuhas"]
+	}
+	
+]

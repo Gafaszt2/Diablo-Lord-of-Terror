@@ -1,0 +1,376 @@
+[
+  {
+    "name": "Moral",
+    "era": "Creation of Sanctuary",
+    "priorities": {
+      "Neutral": 5,
+      "Cultural": 5,
+      "Diplomatic": 3,
+      "Domination": 2,
+      "Scientific": 3
+    },
+    "uniques": [
+      "[+2 Culture] [in all cities]"
+    ],
+    "policies": [
+      {
+        "name": "Family Values",
+        "uniques": [
+          "[+10]% [Happiness] [in all cities]",
+          "[+1 Culture] [in all cities]"
+        ],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Ancient Laws",
+        "uniques": [
+          "[-15]% unhappiness from the number of cities",
+          "[+1 Happiness] [in all cities]"
+        ],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Optional Service",
+        "uniques": [
+          "[5] units cost no maintenance",
+          "Units in cities cost no Maintenance"
+        ],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Moral Complete",
+        "uniques": [
+          "[+1 Culture, +1 Happiness] per [4] population [in all cities]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Society",
+    "era": "Creation of Sanctuary",
+    "priorities": {
+      "Neutral": 2,
+      "Cultural": 5,
+      "Diplomatic": 2,
+      "Domination": 1,
+      "Scientific": 5
+    },
+    "uniques": [
+      "[+2 Science] [in all cities]"
+    ],
+    "policies": [
+      {
+        "name": "Freedom",
+        "uniques": [
+          "[+10]% [Culture] [in all cities]"
+        ],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Innovation",
+        "uniques": [
+          "[+10]% [Science] [in all cities]"
+        ],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Corruption",
+        "uniques": [
+          "[+15]% [Gold] [in all cities]"
+        ],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Society Complete",
+        "uniques": [
+          "[+10]% [Food] [in all cities]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Diplomacy",
+    "era": "Ancient Nephalem Era",
+    "priorities": {
+      "Neutral": 0,
+      "Cultural": 2,
+      "Diplomatic": 8,
+      "Domination": 0,
+      "Scientific": 3
+    },
+    "uniques": [
+      "[-25]% City-State Influence degradation",
+      "[-100]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [2]>"
+    ],
+    "policies": [
+      {
+        "name": "Philantropy",
+        "uniques": [
+          "Gifts of Gold to City-States generate [25]% more Influence"
+        ],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Aesthetics",
+        "uniques": [
+          "Resting point for Influence with City-States is increased by [20]"
+        ],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Scholasticism",
+        "uniques": [
+          "Allied City-States provide [Science] equal to [25]% of what they produce for themselves"
+        ],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Diplomacy Complete",
+        "uniques": [
+          "[-15]% City-State Influence degradation",
+          "[+3 Gold] [in all cities]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ties",
+    "era": "Dark Exile",
+    "priorities": {
+      "Neutral": 0,
+      "Cultural": 5,
+      "Diplomatic": 2,
+      "Domination": 2,
+      "Scientific": 5
+    },
+    "uniques": [
+      "[+10]% [Science] <while the empire is happy>",
+      "[+10]% [Culture] <while the empire is happy>"
+    ],
+    "policies": [
+      {
+        "name": "Loyalty",
+        "uniques": [
+          "[+15]% [Faith] <while the empire is happy>",
+          "[+1 Happiness] from every [Wonder]"
+        ],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Conquest",
+        "uniques": [
+          "[+15]% [Gold] <while the empire is happy>",
+          "[+2 Gold] from every [Wonder]"
+        ],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Dark Lord",
+        "uniques": [
+          "[+2 Faith, +2 Production] from every [Wonder]"
+        ],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Ties Complete",
+        "uniques": [
+          "[+3 Culture] from every [Wonder]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Realm",
+    "era": "Creation of Sanctuary",
+    "priorities": {
+      "Neutral": 5,
+      "Cultural": 5,
+      "Diplomatic": 3,
+      "Domination": 2,
+      "Scientific": 3
+    },
+    "uniques": [
+      "[+10]% [Food] [in all cities]","[+2 Food] from every [Wonder]"
+    ],
+    "policies": [
+      {
+        "name": "Wayfarers",
+        "uniques": ["[+1 Food] from every [Marsh]"
+        ],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Border",
+        "uniques": [
+          "[2] population in a random city"
+        ],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Harvest",
+        "uniques": [
+          "[+1 Production] from every [Forest]"
+        ],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Realm Complete",
+        "uniques": [
+          "Empire enters a [20]-turn Golden Age"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Expansion",
+    "era": "Creation of Sanctuary",
+    "priorities": {
+      "Neutral": 5,
+      "Cultural": 5,
+      "Diplomatic": 3,
+      "Domination": 2,
+      "Scientific": 3
+    },
+    "uniques": [
+      "[+1 Gold, +2 Food] in cities on [Wastes] tiles","[+1 Gold, +2 Food] in cities on [Frostbite] tiles"
+    ],
+    "policies": [
+      {
+        "name": "Snow Lunatic",
+        "uniques": ["[+2 Food] from every [Snow Biome]"
+        ],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Weaponry",
+        "uniques": [
+          "[+10]% [Production] <while the empire is happy>"
+        ],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Organization",
+        "uniques": [
+          "[+20]% growth [in capital]"
+        ],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Expansion Complete",
+        "uniques": [
+          "[+20]% growth [in capital]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Arcane",
+    "era": "Creation of Sanctuary",
+    "priorities": {
+      "Neutral": 0,
+      "Cultural": 0,
+      "Diplomatic": 0,
+      "Domination": 0,
+      "Scientific": 5
+    },
+    "uniques": [
+      "[+10]% Production when constructing [Culture] wonders [in all cities]","[+10]% Production when constructing [Science] wonders [in all cities]","[+10]% [Production] [in all cities]"
+    ],
+    "policies": [
+      {
+        "name": "Tomes",
+        "uniques": ["[+1 Science] from every [Great Improvement]"
+        ],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Seals",
+        "uniques": [
+          "[+10]% Production when constructing [Culture] wonders [in all cities]","[+10]% Production when constructing [Science] wonders [in all cities]"
+        ],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Mastery",
+        "uniques": [
+          "[+1 Science] [in all cities with a garrison]"
+        ],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "Arcane Complete",
+        "uniques": [
+          "Empire enters a [20]-turn Golden Age"
+        ]
+      }
+    ]
+  },
+
+  {
+    "name": "War",
+    "era": "Creation of Sanctuary",
+    "priorities": {
+      "Neutral": 0,
+      "Cultural": 0,
+      "Diplomatic": 0,
+      "Domination": 10,
+      "Scientific": 1
+    },
+    "uniques": [
+      "[+5]% Strength <for [Military] units> <when adjacent to a [Military] unit>"
+    ],
+    "policies": [
+      {
+        "name": "Sacrifice",
+        "uniques": [
+          "Earn [30]% of killed [Military] unit's [Cost] as [Faith]"
+        ],
+        "row": 1,
+        "column": 1
+      },
+      {
+        "name": "Training",
+        "uniques": [
+          "[+33]% XP gained from combat <for [Military] units>"
+        ],
+        "row": 1,
+        "column": 3
+      },
+      {
+        "name": "Bread and Circus",
+        "uniques": [
+          "[+2 Happiness, +2 Culture] [in all cities with a garrison]"
+        ],
+        "row": 1,
+        "column": 5
+      },
+      {
+        "name": "War Complete",
+        "uniques": [
+          "[+10]% Strength <for [Military] units> <when adjacent to a [Military] unit>"
+        ]
+      }
+    ]
+  }
+]

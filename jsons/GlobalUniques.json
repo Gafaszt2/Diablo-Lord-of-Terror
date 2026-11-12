@@ -1,0 +1,16 @@
+{
+    "name": "Global uniques",
+    "uniques": [
+        "May buy [Missionary] units for [500] [Faith] [in all cities] at an increasing price ([500]) <starting from the [Dark Exile]>",
+        "May buy [Inquisitor] units for [300] [Faith] [in all cities] at an increasing price ([500]) <starting from the [Dark Exile]>",
+        "May buy [Great Merchant] units for [1000] [Faith] [in all cities] at an increasing price ([500]) <starting from the [Dark Exile]>",
+        "May buy [Great Horadrim] units for [1000] [Faith] [in all cities] at an increasing price ([500]) <starting from the [Dark Exile]>",
+        "May buy [Great General] units for [1000] [Faith] [in all cities] at an increasing price ([500]) <starting from the [Dark Exile]>",
+    "[-20]% Production when constructing [Culture] buildings [in all cities]","[-20]% Production when constructing [Science] buildings [in all cities]",
+    "[-40]% Production when constructing [Production] buildings [in all cities]",
+        "[+2 Gold, +2 Happiness] [in all cities]","[-70]% Strength for cities",
+        "Remove [Explore The Cathedral Level 1] [in all cities] <upon constructing [Explore The Cathedral Level 1]>",
+        "Remove [Explore The Cathedral Level 2] [in all cities] <upon constructing [Explore The Cathedral Level 2]>",
+        "Remove [Explore The Cathedral Level 3] [in all cities] <upon constructing [Explore The Cathedral Level 3]>"
+    ]
+}

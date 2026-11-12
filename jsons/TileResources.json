@@ -1,0 +1,117 @@
+[
+	{
+		"name": "Grain",
+		"resourceType": "Bonus",
+		"terrainsCanBeFoundOn": ["Dead Fields"],
+		"food": 1,
+		"improvement": "Pen",
+		"uniques": ["Generated on every [25] tiles <in [Green Fields] tiles>"]
+	},
+	{
+		"name": "Milk",
+		"resourceType": "Bonus",
+		"terrainsCanBeFoundOn": ["Green Fields"],
+		"food": 1,
+		"improvement": "Pen",
+		"uniques": ["Generated on every [50] tiles <in [Green Fields] tiles>"]
+	},
+	{
+		"name": "Deer",
+		"resourceType": "Bonus",
+		"terrainsCanBeFoundOn": ["Frostbite"],
+		"food": 1,
+		"improvement": "Pen",
+		"uniques": ["Generated on every [50] tiles <in [Frostbite] tiles>"]
+	},
+	{
+		"name": "Pigs",
+		"resourceType": "Bonus",
+		"terrainsCanBeFoundOn": ["Dead Fields"],
+		"food": 1,
+		"improvement": "Pen",
+		"uniques": ["Generated on every [50] tiles <in [Dead Fields] tiles>"]
+	},
+	{
+		"name": "Ivory",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Wastes"],
+		"gold": 3,
+		"improvement": "Pen",
+		"uniques": ["Generated on every [50] tiles <in [Wastes] tiles>"]
+	},
+	{
+		"name": "Dyes",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Marsh"],
+		"gold": 2,
+		"improvedBy": ["Pen"],
+		"uniques": ["Generated on every [100] tiles <in [Marsh] tiles>"]
+	},
+	{
+		"name": "Gems",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Hill"],
+		"gold": 3,
+		"improvement": "Dredge",
+		"uniques": ["Generated on every [100] tiles <in [Hill] tiles>"]
+	},
+	{
+		"name": "Gold Ore",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Hill"],
+		"gold": 2,
+		"improvement": "Dredge",
+		"uniques": ["Generated on every [100] tiles <in [Hill] tiles>"]
+	},
+	{
+		"name": "Silver",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Hill"],
+		"gold": 2,
+		"improvement": "Dredge",
+		"uniques": ["Generated on every [100] tiles <in [Hill] tiles>"
+		]
+	},
+	{
+		"name": "Incense",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Wastes"],
+		"gold": 2,
+		"improvedBy": ["Dredge"],
+		"uniques": ["Generated on every [100] tiles <in [Wastes] tiles>"]
+	},
+	{
+		"name": "Silk",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Marsh"],
+		"gold": 2,
+		"improvedBy": ["Pen"],
+		"uniques": ["Generated on every [100] tiles <in [Marsh] tiles>"]
+	},
+	{
+		"name": "Spices",
+		"resourceType": "Luxury",
+		"terrainsCanBeFoundOn": ["Marsh"],
+		"gold": 2,
+		"improvedBy": ["Pen"],
+		"uniques": ["Generated on every [100] tiles <in [Marsh] tiles>"]
+	},
+	{
+		"name": "Rune Stones",
+		"resourceType": "Bonus",
+		"terrainsCanBeFoundOn": ["Hill"],
+		"production": 1,
+		"improvement": "Dredge",
+		"improvementStats": {"production": 1},
+		"uniques": ["Generated on every [25] tiles <in [Hill] tiles>"]
+	},
+	{
+		"name": "Mineral",
+		"resourceType": "Strategic",
+		"terrainsCanBeFoundOn": ["Hill"],
+		"production": 1,
+		"improvement": "Dredge",
+		"improvementStats": {"production": 1},
+		"uniques": ["Generated on every [45] tiles <in [Hill] tiles>"]
+	}
+]

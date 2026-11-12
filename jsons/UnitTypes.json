@@ -1,0 +1,117 @@
+[
+    // Angelical
+    {
+        "name": "Defender", // Simple unit
+        "movementType": "Land"
+    },
+    {
+        "name": "Valorblade", // Sword
+        "movementType": "Land"
+    },
+    {
+        "name": "Lightwarden", // Healers
+        "movementType": "Land"
+    },
+    {
+        "name": "Ascendant", // Costly strong mana unit
+        "movementType": "Land"
+    },
+    {
+        "name": "Watcher", // Scouts
+        "movementType": "Land"
+    },
+    {
+        "name": "Sentinel", // The most elite units
+        "movementType": "Land"
+    },
+    // Demonic units
+    {
+        "name": "Malformed", // Non specified class
+        "movementType": "Land"
+    },
+    {
+        "name": "Prime Evil",
+        "movementType": "Land"
+    },
+    {
+        "name": "Lesser Evil",
+        "movementType": "Land"
+    },
+    {
+        "name": "Fallen",
+        "movementType": "Land"
+    },
+    {
+        "name": "Khazra",
+        "movementType": "Land"
+    },
+    {
+        "name": "Succubi",
+        "movementType": "Land"
+    },
+    {
+        "name": "Brute",
+        "movementType": "Land"
+    },
+    {
+        "name": "Arachnid",
+        "movementType": "Land"
+    },
+    {
+        "name": "Cultist",
+        "movementType": "Land"
+    },
+    {
+        "name": "Imp",
+        "movementType": "Land"
+    },
+    {
+        "name": "Demonic Construct", // Siege units
+        "movementType": "Land"
+    },
+    // Nephalem units
+    {
+        "name": "Navy", // Ships
+        "movementType": "Water"
+    },
+    {
+        "name": "Civilian", // Non warriors
+        "movementType": "Land"
+    },
+    {
+        "name": "Soldier", // Non specified class
+        "movementType": "Land"
+    },
+    {
+        "name": "Siege Machine", // Siege units
+        "movementType": "Land"
+    },
+    {
+        "name": "Crusader", // Mid game
+        "movementType": "Land"
+    },
+    {
+        "name": "Monk", // Base
+        "movementType": "Land"
+    },
+    {
+        "name": "Druid", // Advanced for DLC
+        "movementType": "Land"
+    },
+    {
+        "name": "Necromancer", // Advanced for DLC
+        "movementType": "Land"
+    },
+    {
+        "name": "Sorcerer",
+        "movementType": "Land"
+    },
+    {
+        "name": "Rogue", // Base
+        "movementType": "Land"
+    },
+    {
+        "name": "Barbarian", // Base
+        "movementType": "Land"
+    }
+]

@@ -1,0 +1,295 @@
+[
+	{
+		"columnNumber": 0,
+		"era": "Creation of Sanctuary",
+		"techCost": 70,
+		"buildingCost": 40,
+		"wonderCost": 185,
+		"techs": [
+			{
+				"name": "Horadric Oath",
+				"row": 1,
+				"quote": "",
+				"uniques": ["Only available <for [Nephalem] Civilizations>"]
+			},
+			{
+				"name": "Evil Preparation",
+				"row": 9,
+				"quote": "",
+				"uniques": ["Only available <for [Demonic] Civilizations>"]
+			},
+			{
+				"name": "Pure Oration",
+				"row": 13,
+				"quote": "",
+				"uniques": ["Only available <for [Angelical] Civilizations>"]
+			}
+		]
+	},
+	{
+		"columnNumber": 1,
+		"era": "Creation of Sanctuary",
+		"techCost": 115,
+		"buildingCost": 80,
+		"wonderCost": 185,
+		"techs": [
+			{
+				"name": "Tradition",
+				"row": 1,
+				"prerequisites": ["Horadric Oath"],
+				"quote": ""
+			},
+			{
+				"name": "Stoneworking",
+				"row": 3,
+				"prerequisites": ["Horadric Oath"],
+				"quote": ""
+			},
+			{
+				"name": "Early Alchemy",
+				"row": 5,
+				"prerequisites": ["Horadric Oath"],
+				"quote": ""
+			}
+		]
+	},
+	{
+		"columnNumber": 2,
+		"era": "Creation of Sanctuary",
+		"techCost": 210,
+		"buildingCost": 160,
+		"wonderCost": 285,
+		"techs": [
+			{
+				"name": "Theocracy",
+				"row": 1,
+				"prerequisites": ["Tradition"],
+				"quote": ""
+			},
+			{
+				"name": "Astronomy & Portals",
+				"row": 5,
+				"prerequisites": ["Early Alchemy"],
+				"quote": ""
+			},
+			{
+				"name": "Early Metallurgy",
+				"row": 6,
+				"prerequisites": ["Early Alchemy"],
+				"quote": ""
+			},
+			{
+				"name": "Early Engineering",
+				"row": 3,
+				"prerequisites": ["Stoneworking"],
+				"quote": ""
+			}
+		]
+	},
+	{
+		"columnNumber": 3,
+		"era": "Ancient Nephalem Era",
+		"techCost": 435,
+		"buildingCost": 160,
+		"wonderCost": 385,
+		"techs": [
+			{
+				"name": "Imperial Power",
+				"row": 6,
+				"prerequisites": ["Astronomy & Portals","Early Metallurgy"],
+				"quote": ""
+			},
+			{
+				"name": "Architecture",
+				"row": 3,
+				"prerequisites": ["Early Engineering"],
+				"quote": ""
+			},
+			{
+				"name": "Craftsmanship",
+				"row": 4,
+				"prerequisites": ["Early Engineering"],
+				"quote": ""
+			},
+			{
+				"name": "Philosophy",
+				"row": 1,
+				"prerequisites": ["Theocracy"],
+				"quote": ""
+			}
+			//
+
+		]
+	},
+	{
+		"columnNumber": 4,
+		"era": "Ancient Nephalem Era",
+		"techCost": 585,
+		"buildingCost": 360,
+		"wonderCost": 485,
+		"techs": [
+			{
+				"name": "Fanatism",
+				"row": 2,
+				"prerequisites": ["Philosophy","Architecture"],
+				"quote": ""
+			},
+			{
+				"name": "Feudal Reformation",
+				"row": 5,
+				"prerequisites": ["Imperial Power"],
+				"quote": ""
+			},
+			{
+				"name": "Councils",
+				"row": 6,
+				"prerequisites": ["Imperial Power"],
+				"quote": ""
+			},
+			{
+				"name": "Arcane Metallurgy",
+				"row": 4,
+				"uniques":["Enables embarkation for land units"],
+				"prerequisites": ["Craftsmanship"],
+				"quote": ""
+			}
+			//
+
+		]
+	},
+	{
+		"columnNumber": 5,
+		"era": "Dark Exile",
+		"techCost": 695,
+		"buildingCost": 360,
+		"wonderCost": 585,
+		"techs": [
+			{
+				"name": "Ambition",
+				"row": 2,
+				"prerequisites": ["Fanatism"],
+				"quote": ""
+			},
+			{
+				"name": "Manufactories",
+				"row": 6,
+				"prerequisites": ["Councils"],
+				"quote": ""
+			},
+			{
+				"name": "Advanced Metallurgy",
+				"row": 4,
+				"uniques":["Enables [Embarked] units to enter ocean tiles"],
+				"prerequisites": ["Arcane Metallurgy","Feudal Reformation"],
+				"quote": ""
+			}
+			//
+
+		]
+	},
+	{
+		"columnNumber": 6,
+		"era": "Dark Exile",
+		"techCost": 705,
+		"buildingCost": 360,
+		"wonderCost": 585,
+		"techs": [
+			{
+				"name": "Constitution",
+				"row": 2,
+				"prerequisites": ["Ambition"],
+				"quote": ""
+			},
+			{
+				"name": "Classification",
+				"row": 5,
+				"prerequisites": ["Manufactories"],
+				"quote": ""
+			}
+			//
+
+		]
+	},
+	{
+		"columnNumber": 7,
+		"era": "Dark Exile",
+		"techCost": 820,
+		"buildingCost": 360,
+		"wonderCost": 685,
+		"techs": [
+			{
+				"name": "Guilds",
+				"row": 2,
+				"uniques":["Enables conversion of city production to [Gold]","Enables conversion of city production to [Science]"],
+				"prerequisites": ["Constitution"],
+				"quote": ""
+			},
+			{
+				"name": "Early Mechanization",
+				"row": 3,
+				"prerequisites": ["Advanced Metallurgy"],
+				"quote": ""
+			},
+			{
+				"name": "Education",
+				"row": 4,
+				"prerequisites": ["Advanced Metallurgy"],
+				"quote": ""
+			}
+			//
+
+		]
+	},
+	{
+		"columnNumber": 8,
+		"era": "Survival Era",
+		"techCost": 945,
+		"buildingCost": 360,
+		"wonderCost": 685,
+		"techs": [
+			{
+				"name": "Despair",
+				"row": 2,
+				"prerequisites": ["Guilds"],
+				"quote": ""
+			},
+			{
+				"name": "Siege Machines",
+				"row": 3,
+				"prerequisites": ["Early Mechanization"],
+				"quote": ""
+			},
+			{
+				"name": "Castles",
+				"row": 4,
+				"prerequisites": ["Education"],
+				"quote": ""
+			},
+			{
+				"name": "Magical Stones",
+				"row": 6,
+				"prerequisites": ["Education","Classification"],
+				"quote": ""
+			}
+			//
+
+		]
+	},
+	{
+		"columnNumber": 9,
+		"era": "Survival Era",
+		"techCost": 9500,
+		"buildingCost": 750,
+		"wonderCost": 1250,
+		"techs": [
+			{
+				"name": "Future of the Nephalem",
+				"row": 5,
+				"prerequisites": ["Despair","Siege Machines","Castles","Magical Stones"],
+				"uniques": ["Can be continually researched"],
+				"quote": "'I think we agree, the past is over.' - George W. Bush",
+                "civilopediaText": [{"text": "Who knows what the future holds?"}]
+			}
+		]
+	}
+]

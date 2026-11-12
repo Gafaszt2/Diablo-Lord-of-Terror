@@ -1,0 +1,53 @@
+[
+	{
+        "name":"BasicHumanLoot3",
+        "text": "I entered the chamber, what should i do? My lord?",
+        "choices": [
+			{ "text": "Loot equipment.",
+			  "uniques": [	"[+80]% [Production] [in all cities] <for [5] turns>"]},
+      
+      			{ "text": "Loot gold.",
+			  "uniques": [	"Gain [400] [Gold]"] },
+
+			{ "text": "Clean the place, kill all of those demons!",
+			  "uniques": [	"[-90]% XP required for promotions <for [5] turns>"] },
+      
+     			{ "text": "Loot books.",
+			  "uniques": [ 	 "[+50]% [Science] [in all cities] <for [5] turns>"] }
+        ]
+    },
+	{
+        "name":"BasicHumanLoot2",
+        "text": "I entered the chamber, what should i do? My lord?",
+        "choices": [
+			{ "text": "Loot equipment.",
+			  "uniques": [	"[+40]% [Production] [in all cities] <for [5] turns>"]},
+      
+      			{ "text": "Loot gold.",
+			  "uniques": [	"Gain [200] [Gold]"] },
+
+			{ "text": "Clean the place, kill all of those demons!",
+			  "uniques": [	"[-60]% XP required for promotions <for [5] turns>"] },
+      
+     			{ "text": "Loot books.",
+			  "uniques": [ 	 "[+30]% [Science] [in all cities] <for [5] turns>"] }
+        ]
+    },
+    {
+        "name":"BasicHumanLoot1",
+        "text": "I entered the chamber, what should i do? My lord?",
+        "choices": [
+			{ "text": "Loot equipment.",
+			  "uniques": [	"[+20]% [Production] [in all cities] <for [5] turns>"]},
+      
+      			{ "text": "Loot gold.",
+			  "uniques": [	"Gain [50] [Gold]"] },
+
+			{ "text": "Clean the place, kill all of those demons!",
+			  "uniques": [	"[-35]% XP required for promotions <for [5] turns>"] },
+      
+     			{ "text": "Loot books.",
+			  "uniques": [ 	 "[+15]% [Science] [in all cities] <for [5] turns>"] }
+        ]
+    }
+]

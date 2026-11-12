@@ -1,0 +1,411 @@
+[
+	{
+		"name": "Palace",
+		"isNationalWonder": true,
+		"production": 3,
+		"science": 3,
+		"gold": 4,
+		"culture": 3,
+		"happiness": 10, 
+		"cityStrength": 1,
+		"cost": 0,
+		"uniques": ["Indicates the capital city"]
+	},
+	{
+		"name": "Explore The Cathedral Level 1",
+		"obsoleteTech":"Councils",
+		"cost": 100,
+		"isNationalWonder":true,
+		"hurryCostModifier": 40,
+		"uniques": [
+		"Cannot be purchased","Cost increases by [30] when built",
+		"Triggers a [BasicHumanLoot1] event <with [50]% chance>",
+		"Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Explore The Cathedral Level 2",
+		"requiredTech":"Councils",
+		"obsoleteTech":"Classification",
+		"cost": 300,
+		"isNationalWonder":true,
+		"hurryCostModifier": 40,
+		"uniques": [
+		"Cannot be purchased","Cost increases by [30] when built",
+		"Triggers a [BasicHumanLoot2] event <with [50]% chance>",
+		"Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Explore The Cathedral Level 3",
+		"requiredTech":"Classification",
+		"cost": 600,
+		"isNationalWonder":true,
+		"hurryCostModifier": 40,
+		"uniques": [
+		"Cannot be purchased","Cost increases by [30] when built",
+		"Triggers a [BasicHumanLoot3] event <with [50]% chance>",
+		"Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Farm",
+		"food": 1,
+		"cost": 50,
+		"hurryCostModifier": 40,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Hearthstead",
+		"production": 1,
+		"cost": 50,
+		"hurryCostModifier": 40,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Earth Oven",
+		"production": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Stoneworking",
+		"uniques": ["Must be next to [Hill]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Watch",
+		"gold": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Horadric Oath",
+		"uniques": [
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Watchfire",
+		"requiredBuilding": "Watch",
+		"hurryCostModifier": 40,
+		"requiredTech": "Horadric Oath",
+		"uniques": ["[+10]% Production when constructing [Soldier] units [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Shrine",
+		"faith": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Theocracy",
+		"uniques": ["[+3]% [Faith] [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Temple",
+		"faith": 1,
+		"maintenance":1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Philosophy",
+		"uniques": ["[+3]% [Faith] [in this city]","[+10]% Production when constructing [Sorcerer] units [in this city]","[+10]% Production when constructing [Monk] units [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Pagoda",
+		"uniqueTo":"The Bough",
+		"replaces":"Temple",
+		"faith": 1,
+		"culture":2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Philosophy",
+		"uniques": ["[+3]% [Faith] [in this city]","[+10]% Production when constructing [Sorcerer] units [in this city]","[+10]% Production when constructing [Monk] units [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Monument",
+		"culture": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Tradition",
+		"uniques": ["[+3]% [Culture] [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Hunt Mound",
+		"replaces": "Monument",
+		"uniqueTo": "Rogues",
+		"culture": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Tradition",
+		"uniques": ["[+3]% [Culture] [in this city]","[+1 Culture] from [Marsh] tiles [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Stone Pillars",
+		"science": 1,
+		"maintenance":1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Early Alchemy",
+		"uniques": ["[+2]% [Science] [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Library",
+		"science": 2,
+		"maintenance":1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Astronomy & Portals",
+		"uniques": ["[+3]% [Science] [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Dar Al-Hikmah",
+        "replaces": "Library",
+		"uniqueTo": "Kehjistan",
+		"science": 2,
+		"faith":1,
+		"maintenance":2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Astronomy & Portals",
+		"uniques": ["[+6]% [Science] [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Market",
+		"gold": 4,
+		"hurryCostModifier": 40,
+		"requiredTech": "Craftsmanship",
+		"uniques": ["[+10]% [Gold] [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Bazaar",
+		"uniqueTo":"Iron Wolves",
+		"requiredBuilding":"Market",
+		"maintenance": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Craftsmanship",
+		"uniques": ["Must be next to [Wastes]","[+1 Gold] from [Wastes] tiles [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Courthouse",
+		"happiness": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Councils",
+		"uniques": ["Removes extra unhappiness from annexed cities",
+			"Can only be built <in [Annexed] cities>",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Arcane Library",
+		"maintenance": 2,
+		"specialistSlots": {"Horadrim": 2},
+		"hurryCostModifier": 40,
+		"requiredTech": "Arcane Metallurgy",
+		"uniques": ["Removes extra unhappiness from annexed cities",
+			"Can only be built <in [Annexed] cities>",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Abbey",
+		"replaces": "Courthouse",
+		"uniqueTo": "Khanduras",
+		"happiness": 2,
+		"faith": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Councils",
+		"uniques": ["Removes extra unhappiness from annexed cities",
+			"Can only be built <in [Annexed] cities>",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Circus",
+		"happiness": 2,
+		"culture": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Fanatism",
+		"uniques": [
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Amphitheater",
+		"culture": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Fanatism",
+		"uniques": [
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Workshop",
+		"production": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Guilds",
+		"uniques": [
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Guardhouse",
+		"uniqueTo":"Westmarch",
+		"replaces":"Workshop",
+		"production": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Guilds",
+		"uniques": ["[+10]% [Food] [in this city]","[+10]% [Gold] [in this city]","[+10]% Production when constructing [Crusader] units [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Stable",
+		"food": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Manufactories",
+		"uniques": [
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Great Barracks",
+		"isNationalWonder":true,
+		"hurryCostModifier": 40,
+		"requiredTech": "Ambition",
+		"uniques": ["[+20]% Production when constructing [Melee] units [in this city]","[+20]% Production when constructing [Ranged] units [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Great Market",
+		"isNationalWonder":true,
+		"gold": 7,
+		"hurryCostModifier": 40,
+		"requiredTech": "Guilds",
+		"uniques": [
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Great Amphitheater",
+		"isNationalWonder":true,
+		"culture": 4,
+		"hurryCostModifier": 40,
+		"requiredTech": "Ambition",
+		"uniques": [
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Manufactory",
+		"isNationalWonder":true,
+		"production": 5,
+		"maintenance": 3,
+		"hurryCostModifier": 40,
+		"requiredTech": "Manufactories",
+		"uniques": ["[+10]% Production when constructing [Melee] units [in this city]","[+10]% Production when constructing [Ranged] units [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "The Horadric Vault",
+		"isWonder": true,
+		"science": 2,
+		"faith": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Architecture",
+		"uniques": ["Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Tristram Cathedral",
+		"isWonder": true,
+		"faith": 4,
+		"hurryCostModifier": 40,
+		"requiredTech": "Philosophy",
+		"uniques": ["Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "The Summit of Arreat",
+		"isWonder": true,
+		"cityHealth": 10,
+		"faith": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Architecture",
+		"uniques": ["Provides [2] [Mineral]","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "The Yshari Sanctum",
+		"isWonder": true,
+		"science": 3,
+		"hurryCostModifier": 40,
+		"requiredTech": "Philosophy",
+		"uniques": ["Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Garden",
+		"happiness": 1,
+		"gold": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Architecture",
+		"uniques": ["[+1 Gold] from [City center] tiles [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Smithy",
+		"production": 1,
+		"maintenance": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Imperial Power",
+		"uniques": ["Provides [4] [Mineral]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Walls",
+		"cityHealth": 20,
+		"requiredBuilding": "Earth Oven",
+		"hurryCostModifier": 40,
+		"requiredTech": "Early Engineering",
+		"uniques": ["Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Castle",
+		"cityHealth": 50,
+		"maintenance": 5,
+		"requiredBuilding": "Walls",
+		"hurryCostModifier": 40,
+		"requiredTech": "Castles",
+		"uniques": ["Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Armory",
+		"maintenance": 2,
+		"production": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Manufactories",
+		"uniques": ["Provides [2] [Mineral]","Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Royal Armory",
+		"maintenance": 1,
+		"production": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Education",
+		"uniques": ["Provides [2] [Mineral]","Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Festa",
+		"happiness": 3,
+		"maintenance": 5,
+		"requiredBuilding": "Circus",
+		"hurryCostModifier": 40,
+		"requiredTech": "Castles",
+		"uniques": ["Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Hippodrome",
+		"happiness": 5,
+		"maintenance": 5,
+		"requiredBuilding": "Festa",
+		"hurryCostModifier": 40,
+		"requiredTech": "Castles",
+		"uniques": ["Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "University",
+		"science": 3,
+		"maintenance": 2,
+		"requiredBuilding": "Library",
+		"hurryCostModifier": 40,
+		"requiredTech": "Education",
+		"uniques": ["Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Mint",
+		"gold": 3,
+		"requiredBuilding": "Stone Pillars",
+		"hurryCostModifier": 40,
+		"requiredTech": "Education",
+		"uniques": ["Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	}
+
+]

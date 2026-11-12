@@ -1,0 +1,61 @@
+[
+	{
+		"name": "Desert Survival I",
+		"uniques": ["[+15]% Strength <when fighting in [Wastes] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Desert Survival II",
+		"prerequisites": ["Desert Survival I"],
+		"uniques": ["[+15]% Strength <when fighting in [Wastes] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Forest Survival I",
+		"uniques": ["[+15]% Strength <when fighting in [Green Fields] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Forest Survival II",
+		"prerequisites": ["Forest Survival I"],
+		"uniques": ["[+15]% Strength <when fighting in [Green Fields] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Barren Survival I",
+		"uniques": ["[+15]% Strength <when fighting in [Dead Fields] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Barren Survival II",
+		"prerequisites": ["Barren Survival I"],
+		"uniques": ["[+15]% Strength <when fighting in [Dead Fields] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Snow Survival I",
+		"uniques": ["[+15]% Strength <when fighting in [Frostbite] tiles>","[+15]% Strength <when fighting in [Snow Biome] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Snow Survival II",
+		"prerequisites": ["Snow Survival I"],
+		"uniques": ["[+15]% Strength <when fighting in [Frostbite] tiles>","[+15]% Strength <when fighting in [Snow Biome] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Rough Terrain Survival I",
+		"uniques": ["[+15]% Strength <when fighting in [Lakes] tiles>","[+15]% Strength <when fighting in [Hill] tiles>","[+15]% Strength <when fighting in [Marsh] tiles>","[+15]% Strength <when fighting in [Oasis] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Rough Terrain Survival II",
+		"prerequisites": ["Rough Terrain Survival I"],
+		"uniques": ["[+15]% Strength <when fighting in [Lakes] tiles>","[+15]% Strength <when fighting in [Hill] tiles>","[+15]% Strength <when fighting in [Marsh] tiles>","[+15]% Strength <when fighting in [Oasis] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{	
+		"name": "Unable to pillage tiles",
+		"uniques": ["Unable to pillage tiles"]
+	}
+]

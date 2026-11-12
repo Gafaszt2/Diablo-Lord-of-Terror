@@ -1,0 +1,528 @@
+[
+	// Angelical
+	{
+		"name": "Architect of Light",
+		"unitType": "Defender",
+		"movement": 2,
+		"cost": 106,
+		"uniques": ["Only available <for [Angelical] Civilizations>",
+			"Founds a new city <by consuming this unit>", "Excess Food converted to Production when under construction",
+			"Requires at least [3] population"],
+		"hurryCostModifier": 20
+	},
+	{
+		"name": "Guardian",
+		"unitType": "Defender",
+		"movement": 2,
+		"uniques": ["Only available <for [Angelical] Civilizations>",
+		"Can build [Land] improvements on tiles"],
+		"cost": 70
+	},
+	// Demonic
+	{
+		"name": "Putrid Legion",
+		"unitType": "Malformed",
+		"movement": 2,
+		"cost": 106,
+		"uniques": ["Only available <for [Demonic] Civilizations>",
+			"Founds a new city <by consuming this unit>", "Excess Food converted to Production when under construction",
+			"Requires at least [3] population"],
+		"hurryCostModifier": 20
+	},
+	{
+		"name": "Pestilent Flesh",
+		"unitType": "Malformed",
+		"movement": 2,
+		"uniques": ["Only available <for [Demonic] Civilizations>",
+		"Can build [Land] improvements on tiles"],
+		"cost": 70
+	},
+	// Nephalem
+	{
+		"name": "Missionary",
+		"requiredTech":"Theocracy",
+		"unitType": "Civilian",
+		"uniques": ["Only available <for [Nephalem] Civilizations>","Limited to [2] per Civilization",
+            "Can Spread Religion <for [4] movement> <[2] times> <after which this unit is consumed>",
+            "May enter foreign tiles without open borders, but loses [250] religious strength each turn it ends there",
+			"Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+			"[-1] Sight", "Unbuildable", "Religious Unit", "Only available <when religion is enabled>"],
+		"movement": 4,
+		"religiousStrength": 1000
+	},
+	{
+		"name": "Inquisitor",
+		"requiredTech":"Theocracy",
+		"unitType": "Civilian",
+		"uniques": ["Only available <for [Nephalem] Civilizations>","Prevents spreading of religion to the city it is next to","Limited to [2] per Civilization",
+			"Can remove other religions from cities <in [Friendly] tiles> <once> <after which this unit is consumed>",
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+			"[+1] Sight", "Only available <when religion is enabled>", "Unbuildable", "Religious Unit"
+		],
+		"movement": 3
+	},
+	{
+		"name": "Great Prophet",
+		"requiredTech":"Theocracy",
+		"unitType": "Civilian",
+		"uniques": ["Only available <for [Nephalem] Civilizations>","Limited to [1] per Civilization",
+            "Can instantly construct a [Altar] improvement <by consuming this unit> <if it hasn't used other actions yet>",
+            "Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
+			"Removes other religions when spreading religion",
+            "May found a religion <by consuming this unit> <if it hasn't used other actions yet>",
+            "May enhance a religion <by consuming this unit>  <if it hasn't used other actions yet>",
+            "Is part of Great Person group [Prophet]",
+			"May enter foreign tiles without open borders", "[-1] Sight", "Great Person - [Faith]",
+			"Unbuildable", "Religious Unit", "Only available <when religion is enabled>",
+			"Takes your religion over the one in their birth city"],
+		"movement": 2,
+		"religiousStrength": 1000
+	},
+	{
+		"name": "Great Patriarch",
+		"uniqueTo":"The Bough",
+		"replaces":"Great Prophet",
+		"requiredTech":"Theocracy",
+		"unitType": "Civilian",
+		"uniques": ["Only available <for [Nephalem] Civilizations>","Limited to [1] per Civilization","[+10]% Strength bonus for [{Military} {Land}] units within [2] tiles",
+            "Can instantly construct a [Altar] improvement <by consuming this unit> <if it hasn't used other actions yet>",
+            "Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
+			"Removes other religions when spreading religion",
+            "May found a religion <by consuming this unit> <if it hasn't used other actions yet>",
+            "May enhance a religion <by consuming this unit>  <if it hasn't used other actions yet>",
+            "Is part of Great Person group [Prophet]",
+			"May enter foreign tiles without open borders", "[-1] Sight", "Great Person - [Faith]",
+			"Unbuildable", "Religious Unit", "Only available <when religion is enabled>",
+			"Takes your religion over the one in their birth city"],
+		"movement": 2,
+		"religiousStrength": 1000
+	},
+	{
+		"name": "Great Merchant",
+		"unitType": "Civilian",
+		"uniqueTo":"Iron Wolves",
+		"uniques": ["Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence",
+            "Is part of Great Person group [Great Person]",
+			"Great Person - [Gold]", "Unbuildable", "Uncapturable"],
+		"movement": 2
+	},
+	{
+		"name": "Great General",
+		"unitType": "Civilian",
+		"uniques": [
+            "[+15]% Strength bonus for [{Military} {Land}] units within [2] tiles",
+			"Can be earned through combat <for [Land] units>",
+            "Is part of Great Person group [General]",
+			"Great Person - [War]", "Unbuildable", "Uncapturable"],
+		"movement": 2
+	},
+	{
+		"name": "Great Horadrim",
+		"requiredTech":"Arcane Metallurgy",
+		"unitType": "Civilian",
+		"uniques": ["Only available <for [Nephalem] Civilizations>","Limited to [1] per Civilization",
+            "Can instantly construct a [Chamber] improvement <by consuming this unit> <if it hasn't used other actions yet>",
+            "Is part of Great Person group [Horadrim]",
+			"May enter foreign tiles without open borders", "[-1] Sight", "Great Person - [Horadrim]",
+			"Unbuildable", "Religious Unit", "Only available <when religion is enabled>",
+			"Takes your religion over the one in their birth city"],
+		"movement": 2,
+		"religiousStrength": 1000
+	},
+	{
+		"name": "Settler",
+		"unitType": "Civilian",
+		"movement": 2,
+		"cost": 126,
+		"uniques": ["Only available <for [Nephalem] Civilizations>",
+			"Founds a new city <by consuming this unit>", "Excess Food converted to Production when under construction",
+			"Requires at least [3] population"],
+		"hurryCostModifier": 20
+	},
+	{
+		"name": "Worker",
+		"unitType": "Civilian",
+		"movement": 2,
+		"uniques": ["Only available <for [Nephalem] Civilizations>",
+		"Can build [Land] improvements on tiles","Automation is a primary action"],
+		"cost": 70
+	},
+	{
+		"name": "Scout",
+		"upgradesTo":"Skirmisher",
+		"obsoleteTech":"Imperial Power",
+		"unitType": "Rogue",
+		"strength": 3,
+		"movement": 3,
+		"uniques": ["Only available <for [Nephalem] Civilizations>","[+1] Sight"
+		],
+		"cost": 80
+	},
+	{
+		"name": "Archer",
+		"upgradesTo":"Arbalester",
+        "obsoleteTech": "Early Metallurgy",
+		"unitType": "Rogue",
+		"movement": 2,
+		"strength": 3,
+		"rangedStrength": 4,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 80
+	},
+	{
+		"name": "Huntress",
+		"replaces": "Archer",
+		"uniqueTo": "Rogues",
+		"upgradesTo":"Arbalester",
+        "obsoleteTech": "Early Metallurgy",
+		"unitType": "Rogue",
+		"movement": 3,
+		"strength": 3,
+		"rangedStrength": 4,
+		"uniques": ["Only available <for [Nephalem] Civilizations>","[+1] Sight"],
+		"cost": 80
+	},
+	{
+		"name": "Arbalester",
+		"upgradesTo":"Crossbowman",
+		"requiredTech":"Early Metallurgy",
+        "obsoleteTech": "Feudal Reformation",
+		"unitType": "Rogue",
+		"movement": 2,
+		"strength": 6,
+		"rangedStrength": 8,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 80
+	},
+	{
+		"name": "Crossbowman",
+		"upgradesTo":"Elite Crossbowman",
+		"requiredTech":"Feudal Reformation",
+        "obsoleteTech": "Early Mechanization",
+		"unitType": "Rogue",
+		"movement": 2,
+		"strength": 16,
+		"rangedStrength": 21,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 80
+	},
+	{
+		"name": "Elite Crossbowman",
+		"requiredTech":"Early Mechanization",
+		"unitType": "Rogue",
+		"movement": 2,
+		"strength": 34,
+		"rangedStrength": 42,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 460
+	},
+	{
+		"name": "Warrior",
+		"upgradesTo": "Frontier Guard",
+        "obsoleteTech": "Early Metallurgy",
+		"unitType": "Soldier",
+		"movement": 2,
+		"strength": 6,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 90
+	},
+	{
+		"name": "Frontier Guard",
+		"upgradesTo": "Spearman",
+		"unitType": "Soldier",
+		"requiredTech": "Early Metallurgy",
+		"obsoleteTech": "Imperial Power",
+		"movement": 2,
+		"strength": 10,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 130
+	},
+	{
+		"name": "Spearman",
+		"upgradesTo": "Swordsman",
+		"unitType": "Soldier",
+		"requiredTech": "Imperial Power",
+		"obsoleteTech": "Advanced Metallurgy",
+		"movement": 2,
+		"strength": 17,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 130
+	},
+	{
+		"name": "Swordsman",
+		"upgradesTo":"Longswordsman",
+		"unitType": "Soldier",
+		"requiredTech": "Advanced Metallurgy",
+		"obsoleteTech": "Education",
+		"movement": 2,
+		"strength": 27,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 130
+	},
+	{
+		"name": "Al-Sahir",
+		"replaces": "Swordsman",
+		"uniqueTo": "Kehjistan",
+		"upgradesTo":"Longswordsman",
+		"unitType": "Soldier",
+		"requiredTech": "Advanced Metallurgy",
+		"obsoleteTech": "Education",
+		"movement": 2,
+		"strength": 29,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 130
+	},
+	{
+		"name": "Longswordsman",
+		"unitType": "Soldier",
+		"requiredTech": "Education",
+		"movement": 2,
+		"strength": 40,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 460
+	},
+	{
+		"name": "Brute",
+		"uniqueTo":"Arreat",
+		"upgradesTo":"Elite Brute",
+		"unitType": "Barbarian",
+		"obsoleteTech":"Advanced Metallurgy",
+		"requiredTech": "Imperial Power",
+		"movement": 2,
+		"strength": 20,
+		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 130
+	},
+	{
+		"name": "Skirmisher",
+		"upgradesTo":"Elite Skirmisher",
+		"unitType": "Rogue",
+		"requiredTech": "Imperial Power",
+		"obsoleteTech":"Advanced Metallurgy",
+		"movement": 2,
+		"rangedStrength": 15,
+		"strength": 13,
+		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 130
+	},
+	{
+		"name": "Elite Brute",
+		"uniqueTo":"Arreat",
+		"unitType": "Barbarian",
+		"requiredTech": "Advanced Metallurgy",
+		"movement": 2,
+		"strength": 40,
+		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 230
+	},
+	{
+		"name": "Elite Skirmisher",
+		"unitType": "Rogue",
+		"requiredTech": "Advanced Metallurgy",
+		"movement": 2,
+		"rangedStrength": 30,
+		"strength": 20,
+		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 230
+	},
+	{
+		"name": "Knight",
+		"upgradesTo": "Penitent Knight",
+		"obsoleteTech":"Advanced Metallurgy",
+		"unitType": "Crusader",
+		"requiredTech": "Feudal Reformation",
+		"movement": 2,
+		"strength": 25,
+		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 130
+	},
+	{
+		"name": "Mounted Knight",
+		"uniqueTo":"Westmarch",
+		"replaces":"Knight",
+		"upgradesTo": "Penitent Knight",
+		"obsoleteTech":"Advanced Metallurgy",
+		"unitType": "Crusader",
+		"requiredTech": "Feudal Reformation",
+		"movement": 3,
+		"strength": 25,
+		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>","[+25]% Strength <when defending>"
+		],
+		"cost": 130
+	},
+	{
+		"name": "Catapult",
+		"upgradesTo":"Trebuchet",
+		"obsoleteTech":"Early Mechanization",
+		"unitType": "Siege Machine",
+		"requiredTech": "Feudal Reformation",
+		"movement": 1,
+		"strength": 10,
+		"rangedStrength": 15,
+		"uniques": ["Limited to [3] per Civilization","[+200]% Strength <vs cities> <when attacking>","Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 130
+	},
+	{
+		"name": "Trebuchet",
+		"upgradesTo":"Ballista",
+		"obsoleteTech":"Siege Machines",
+		"unitType": "Siege Machine",
+		"requiredTech": "Early Mechanization",
+		"movement": 1,
+		"strength": 20,
+		"rangedStrength": 50,
+		"uniques": ["Limited to [3] per Civilization","[+250]% Strength <vs cities> <when attacking>","Only available <for [Nephalem] Civilizations>"],
+		"cost": 130
+	},
+	{
+		"name": "Ballista",
+		"unitType": "Siege Machine",
+		"requiredTech": "Siege Machines",
+		"movement": 1,
+		"strength": 40,
+		"rangedStrength": 100,
+		"uniques": ["Limited to [3] per Civilization","[+350]% Strength <vs cities> <when attacking>","Only available <for [Nephalem] Civilizations>"],
+		"cost": 460
+	},
+	{
+		"name": "Penitent Knight",
+		"unitType": "Crusader",
+		"upgradesTo":"Paladin",
+		"requiredTech": "Advanced Metallurgy",
+		"obsoleteTech":"Education",
+		"movement": 2,
+		"strength": 35,
+		"uniques": ["Consumes [2] [Mineral]","Only available <for [Nephalem] Civilizations>"],
+		"cost": 230
+	},
+	{
+		"name": "Paladin",
+		"upgradesTo":"Pure Soldier",
+		"obsoleteTech":"Magical Stones",
+		"unitType": "Crusader",
+		"requiredTech": "Education",
+		"movement": 2,
+		"strength": 50,
+		"uniques": ["Consumes [3] [Mineral]","Only available <for [Nephalem] Civilizations>"],
+		"cost": 130
+	},
+	{
+		"name": "Prince",
+		"replaces": "Paladin",
+		"uniqueTo": "Khanduras",
+		"upgradesTo":"Pure Soldier",
+		"obsoleteTech":"Magical Stones",
+		"unitType": "Crusader",
+		"requiredTech": "Education",
+		"movement": 2,
+		"strength": 50,
+		"uniques": ["Consumes [3] [Mineral]","Only available <for [Nephalem] Civilizations>","[-10]% Strength for enemy [Military] units in adjacent [All] tiles"],
+		"cost": 130
+	},
+	{
+		"name": "Pure Soldier",
+		"unitType": "Crusader",
+		"requiredTech": "Magical Stones",
+		"movement": 2,
+		"strength": 70,
+		"uniques": ["Consumes [5] [Mineral]","Only available <for [Nephalem] Civilizations>"],
+		"cost": 460
+	},
+	{
+		"name": "Evoker",
+		"upgradesTo":"Purifier",
+		"obsoleteTech":"Fanatism",
+		"unitType": "Monk",
+		"requiredTech": "Philosophy",
+		"movement": 2,
+		"strength": 16,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 160
+	},
+	{
+		"name": "Purifier",
+		"upgradesTo":"Holy Summoner",
+		"obsoleteTech":"Constitution",
+		"unitType": "Monk",
+		"requiredTech": "Fanatism",
+		"movement": 2,
+		"strength": 27,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 160
+	},
+	{
+		"name": "Holy Summoner",
+		"upgradesTo":"Merciful Monk",
+		"obsoleteTech":"Despair",
+		"unitType": "Monk",
+		"requiredTech": "Constitution",
+		"movement": 2,
+		"strength": 34,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 160
+	},
+	{
+		"name": "Merciful Monk",
+		"unitType": "Monk",
+		"requiredTech": "Despair",
+		"movement": 2,
+		"strength": 50,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 460
+	},
+	{
+		"name": "Cog",
+		"upgradesTo":"Galley",
+		"obsoleteTech":"Advanced Metallurgy",
+		"unitType": "Navy",
+		"requiredTech": "Arcane Metallurgy",
+		"movement": 3,
+		"strength": 40,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 130
+	},
+	{
+		"name": "Galley",
+		"upgradesTo":"Carrack",
+		"obsoleteTech":"Classification",
+		"unitType": "Navy",
+		"requiredTech": "Advanced Metallurgy",
+		"movement": 3,
+		"strength": 60,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 230
+	},
+	{
+		"name": "Carrack",
+		"upgradesTo":"Great Ship",
+		"obsoleteTech":"Magical Stones",
+		"unitType": "Navy",
+		"requiredTech": "Classification",
+		"movement": 3,
+		"strength": 80,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 330
+	},
+	{
+		"name": "Great Ship",
+		"unitType": "Navy",
+		"requiredTech": "Magical Stones",
+		"movement": 3,
+		"strength": 210,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 430
+	}
+]
