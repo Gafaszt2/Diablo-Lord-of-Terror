@@ -30,15 +30,7 @@
         "movementType": "Land"
     },
     {
-        "name": "Prime Evil",
-        "movementType": "Land"
-    },
-    {
-        "name": "Lesser Evil",
-        "movementType": "Land"
-    },
-    {
-        "name": "Fallen",
+        "name": "Brawler", // Pure Melee
         "movementType": "Land"
     },
     {
@@ -47,10 +39,6 @@
     },
     {
         "name": "Succubi",
-        "movementType": "Land"
-    },
-    {
-        "name": "Brute",
         "movementType": "Land"
     },
     {

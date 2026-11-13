@@ -1,43 +1,4 @@
 [
-	// Angelical
-	{
-		"name": "Architect of Light",
-		"unitType": "Defender",
-		"movement": 2,
-		"cost": 106,
-		"uniques": ["Only available <for [Angelical] Civilizations>",
-			"Founds a new city <by consuming this unit>", "Excess Food converted to Production when under construction",
-			"Requires at least [3] population"],
-		"hurryCostModifier": 20
-	},
-	{
-		"name": "Guardian",
-		"unitType": "Defender",
-		"movement": 2,
-		"uniques": ["Only available <for [Angelical] Civilizations>",
-		"Can build [Land] improvements on tiles"],
-		"cost": 70
-	},
-	// Demonic
-	{
-		"name": "Putrid Legion",
-		"unitType": "Malformed",
-		"movement": 2,
-		"cost": 106,
-		"uniques": ["Only available <for [Demonic] Civilizations>",
-			"Founds a new city <by consuming this unit>", "Excess Food converted to Production when under construction",
-			"Requires at least [3] population"],
-		"hurryCostModifier": 20
-	},
-	{
-		"name": "Pestilent Flesh",
-		"unitType": "Malformed",
-		"movement": 2,
-		"uniques": ["Only available <for [Demonic] Civilizations>",
-		"Can build [Land] improvements on tiles"],
-		"cost": 70
-	},
-	// Nephalem
 	{
 		"name": "Missionary",
 		"requiredTech":"Theocracy",
@@ -143,6 +104,7 @@
 		"name": "Worker",
 		"unitType": "Civilian",
 		"movement": 2,
+		"strength": 1,
 		"uniques": ["Only available <for [Nephalem] Civilizations>",
 		"Can build [Land] improvements on tiles","Automation is a primary action"],
 		"cost": 70
@@ -440,6 +402,17 @@
 		"cost": 460
 	},
 	{
+		"name": "Doom Knight",
+		"uniqueTo":"Realm of Terror",
+		"replaces":"Pure Soldier",
+		"unitType": "Brawler",
+		"requiredTech": "Magical Stones",
+		"movement": 2,
+		"strength": 74,
+		"uniques": ["Consumes [5] [Mineral]","[-15]% Strength for enemy [Crusader] units in adjacent [All] tiles","Only available <for [Nephalem] Civilizations>"],
+		"cost": 460
+	},
+	{
 		"name": "Evoker",
 		"upgradesTo":"Purifier",
 		"obsoleteTech":"Fanatism",
@@ -484,6 +457,18 @@
 		"cost": 460
 	},
 	{
+		"name": "Pit Lord",
+		"uniqueTo":"Realm of Terror",
+		"replaces":"Merciful Monk",
+		"unitType": "Brawler",
+		"requiredTech": "Despair",
+		"movement": 2,
+		"strength": 54,
+		"uniques": ["[-15]% Strength for enemy [Monk] units in adjacent [All] tiles","Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 460
+	},
+	{
 		"name": "Cog",
 		"upgradesTo":"Galley",
 		"obsoleteTech":"Advanced Metallurgy",
@@ -524,5 +509,56 @@
 		"strength": 210,
 		"uniques": ["Only available <for [Nephalem] Civilizations>"],
 		"cost": 430
+	},
+	//Barbarian
+	{
+		"name": "Undead",
+		"uniqueTo":"Barbarians",
+		"replaces":"Warrior",
+		"upgradesTo": "Frontier Guard",
+        "obsoleteTech": "Early Metallurgy",
+		"unitType": "Soldier",
+		"movement": 2,
+		"strength": 6,
+		"uniques": ["Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 90
+	},
+	{
+		"name": "Lunatic",
+		"uniqueTo":"Barbarians",
+		"replaces":"Elite Brute",
+		"unitType": "Malformed",
+		"requiredTech": "Advanced Metallurgy",
+		"movement": 2,
+		"strength": 40,
+		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 230
+	},
+	{
+		"name": "Zombified Knight",
+		"uniqueTo":"Barbarians",
+		"replaces":"Knight",
+		"upgradesTo": "Penitent Knight",
+		"obsoleteTech":"Advanced Metallurgy",
+		"unitType": "Malformed",
+		"requiredTech": "Feudal Reformation",
+		"movement": 2,
+		"strength": 25,
+		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		],
+		"cost": 130
+	},
+	{
+		"name": "Pestilent Witch",
+		"uniqueTo":"Barbarians",
+		"replaces":"Pure Soldier",
+		"unitType": "Malformed",
+		"requiredTech": "Magical Stones",
+		"movement": 2,
+		"strength": 70,
+		"uniques": ["Consumes [5] [Mineral]","Only available <for [Nephalem] Civilizations>"],
+		"cost": 460
 	}
 ]

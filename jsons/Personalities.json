@@ -1,5 +1,41 @@
 [
   {
+  "name": "Diablo",
+  "preferredVictoryType": "Domination",
+  "production": 5,
+  "food": 6,
+  "gold": 5,
+  "science": 4,
+  "culture": 4,
+  "happiness": 3,
+  "faith": 9,
+  "military": 10,
+  "aggressive": 8,
+  "declareWar": 7,
+  "commerce": 4,
+  "diplomacy": 1,
+  "loyal": 1,
+  "expansion": 6,
+  "denounceWillingness": 9,
+  "priorities": {
+    "Piety": 10,
+    "Honor": 10,
+    "Autocracy": 9,
+    "Liberty": 6,
+    "Tradition": 3,
+    "Order": 6,
+    "Patronage": 2,
+    "Commerce": 3,
+    "Freedom": 1,
+    "Rationalism": 1
+  },
+  "civilopediaText": [
+    {
+      "text": "The Prime Evil of Terror, embodying humanity's deepest fears. Diablo seeks not to rule through diplomacy or enlightened governance, but to shatter mortal civilization through relentless demonic invasion and psychological warfare. He spreads his dark faith rapidly through combat, purchasing elite nightmarish legions with the souls of the fallen. He is a treacherous, dominating force that recognizes only strength and terror."
+    }
+  ]
+},
+  {
     "name": "King Justinian IV",
     "preferredVictoryType": "Domination",
     "production": 7,

@@ -265,7 +265,35 @@
 		"cities": ["Westmarch", "Duncraig", "Bramwell", "Kingsport", "Hillsfar", "Ransim", "Corvus", "Tauruk's Port", "Gideon's Court", "Westmarch Overlook", "The Wolf Gate", "Survivors' Enclave"],
         "spyNames": ["Leah"]
     },
+    {
+		"name": "Realm of Terror",
+		"leaderName": "Diablo",
+		"personality": "Diablo",
+		"adjective": ["Terrors"],
+		"startBias": ["Dead Fields"],
+		"preferredVictoryType":"Domination",
+		"favoredReligion": "Triune",
 
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [36, 21, 21],
+		"innerColor": [237, 74, 74],
+		"uniqueName": "Coven of Terror",
+		"uniques": ["Nephalem","Cannot build [Crusader] units","Cannot build [Monk] units","[+1 Production] from every [Shrine]","[+1 Faith] in cities on [Dead Fields] tiles","[+25]% Spread Religion Strength","[+20]% Production when constructing [Melee] units [in all cities]"],
+		"cities": ["Chaos Sanctuary","The Black Abyss","Temple of Love","The Labyrinth","River of Flame","Hellforge","Cathedral of Tristram","City of the Damned","Plains of Despair","Outer Steppes","Pit of Acheron","Infernal Pit","Abaddon","Altar of Terror","Citadel of Dread","Spire of Terror","Chasm of Nightmares","Mefis's Sanctum","Bastion of Dread"],
+        "spyNames": ["Leah"]
+    },
 	////// City States
     {
 		"name": "El'ziba",
@@ -275,8 +303,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [230, 208, 115],
+		"innerColor": [26, 24, 20],
 		"uniques":["Nephalem"],
 		"cities": ["El'ziba"]
 	},
@@ -288,8 +316,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [250, 164, 65],
+		"innerColor": [26, 24, 20],
 		"uniques":["Nephalem"],
 		"cities": ["Ascetia"]
 	},
@@ -301,8 +329,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [230, 208, 115],
+		"innerColor": [26, 24, 20],
 		"uniques":["Nephalem"],
 		"cities": ["Al-Aliesh"]
 	},
@@ -314,8 +342,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [230, 208, 115],
+		"innerColor": [26, 24, 20],
 		"uniques":["Nephalem"],
 		"cities": ["Ureh"]
 	},
@@ -328,8 +356,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [28, 27, 27],
+		"innerColor": [237, 52, 52],
 		"uniques":["Nephalem"],
 		"cities": ["Forgotten Tower"]
 	},
@@ -341,8 +369,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [28, 27, 27],
+		"innerColor": [237, 132, 52],
 		"uniques":["Nephalem"],
 		"cities": ["Bregin's Folly"]
 	},
@@ -354,8 +382,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [28, 27, 27],
+		"innerColor": [237, 52, 52],
 		"uniques":["Nephalem"],
 		"cities": ["Forgotten Tower"]
 	},
@@ -367,8 +395,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [28, 27, 27],
+		"innerColor": [237, 132, 52],
 		"uniques":["Nephalem"],
 		"cities": ["Iron Keep"]
 	},
@@ -380,8 +408,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [28, 27, 27],
+		"innerColor": [237, 52, 52],
 		"uniques":["Nephalem"],
 		"cities": ["Sescheron"]
 	},
@@ -394,8 +422,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [26, 32, 38],
+		"innerColor": [52, 149, 235],
 		"uniques":["Nephalem"],
 		"cities": ["Rathma's Crypt"]
 	},
@@ -407,8 +435,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [26, 32, 38],
+		"innerColor": [52, 235, 156],
 		"uniques":["Nephalem"],
 		"cities": ["Tal Rasha's Tomb"]
 	},
@@ -420,8 +448,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [26, 32, 38],
+		"innerColor": [52, 149, 235],
 		"uniques":["Nephalem"],
 		"cities": ["Sun Mausoleum"]
 	},
@@ -433,8 +461,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [26, 32, 38],
+		"innerColor": [52, 235, 156],
 		"uniques":["Nephalem"],
 		"cities": ["Kurast Necropolis"]
 	},
@@ -446,8 +474,8 @@
 		"declaringWar": "You leave us no choice. War it must be.",
 		"attacked": "Very well, this shall not be forgotten.",
 		"defeated": "Perhaps now we will find peace in death...",
-		"outerColor": [0, 0, 0],
-		"innerColor": [167, 162, 216],
+		"outerColor": [26, 32, 38],
+		"innerColor": [52, 149, 235],
 		"uniques":["Nephalem"],
 		"cities": ["Ancients Sepulcher"]
 	},

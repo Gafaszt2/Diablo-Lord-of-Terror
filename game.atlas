@@ -27,203 +27,203 @@ BuildingIcons/Dar Al-Hikmah
   index: -1
 BuildingIcons/Earth Oven
   rotate: false
-  xy: 933, 804
+  xy: 1041, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Explore The Cathedral Level 1
   rotate: false
-  xy: 1257, 912
+  xy: 1257, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Explore The Cathedral Level 2
   rotate: false
-  xy: 1257, 912
+  xy: 1257, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Explore The Cathedral Level 3
   rotate: false
-  xy: 1257, 912
+  xy: 1257, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Festa
   rotate: false
-  xy: 1365, 912
+  xy: 1365, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Great Amphitheater
   rotate: false
-  xy: 1581, 804
+  xy: 1689, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Great Barracks
   rotate: false
-  xy: 1689, 912
+  xy: 1689, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Great Market
   rotate: false
-  xy: 1797, 912
+  xy: 1797, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Guardhouse
   rotate: false
-  xy: 1905, 804
+  xy: 220, 668
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hippodrome
   rotate: false
-  xy: 220, 560
+  xy: 220, 452
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hunt Mound
   rotate: false
-  xy: 220, 344
+  xy: 220, 236
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Manufactory
   rotate: false
-  xy: 544, 696
+  xy: 436, 480
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Royal Armory
   rotate: false
-  xy: 868, 696
+  xy: 760, 480
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Smithy
   rotate: false
-  xy: 652, 372
+  xy: 544, 156
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Stone Pillars
   rotate: false
-  xy: 760, 480
+  xy: 652, 264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/The Summit of Arreat
   rotate: false
-  xy: 436, 48
+  xy: 976, 588
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/The Yshari Sanctum
   rotate: false
-  xy: 544, 156
+  xy: 1084, 696
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Tristram Cathedral
   rotate: false
-  xy: 868, 480
+  xy: 760, 264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Watch
   rotate: false
-  xy: 976, 588
+  xy: 976, 480
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Watchfire
   rotate: false
-  xy: 1084, 696
+  xy: 1084, 588
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 CityStateIcons/Caravanserai
   rotate: false
-  xy: 1192, 756
+  xy: 760, 158
   size: 40, 40
   orig: 40, 40
   offset: 0, 0
   index: -1
 CityStateIcons/Dungeon
   rotate: false
-  xy: 652, 158
+  xy: 868, 266
   size: 40, 40
   orig: 40, 40
   offset: 0, 0
   index: -1
 CityStateIcons/Monastery
   rotate: false
-  xy: 710, 216
+  xy: 1034, 432
   size: 40, 40
   orig: 40, 40
   offset: 0, 0
   index: -1
 CityStateIcons/Necropolis
   rotate: false
-  xy: 760, 266
+  xy: 1084, 482
   size: 40, 40
   orig: 40, 40
   offset: 0, 0
   index: -1
 EmojiIcons/Culture
   rotate: false
-  xy: 652, 206
+  xy: 760, 206
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 EmojiIcons/Food
   rotate: false
-  xy: 760, 314
+  xy: 868, 314
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 EmojiIcons/Happiness
   rotate: false
-  xy: 868, 422
+  xy: 976, 422
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 EmojiIcons/Production
   rotate: false
-  xy: 976, 530
+  xy: 1084, 530
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 EmojiIcons/Science
   rotate: false
-  xy: 1084, 638
+  xy: 1192, 638
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -251,14 +251,14 @@ ImprovementIcons/City center
   index: -1
 ImprovementIcons/Dredge
   rotate: false
-  xy: 4, 20
+  xy: 112, 128
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/Pen
   rotate: false
-  xy: 544, 480
+  xy: 760, 696
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -272,77 +272,161 @@ NationIcons/Arreat
   index: -1
 NationIcons/Iron Wolves
   rotate: false
-  xy: 220, 20
+  xy: 328, 696
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Kehjistan
   rotate: false
-  xy: 328, 696
+  xy: 328, 588
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Khanduras
   rotate: false
-  xy: 328, 588
+  xy: 436, 696
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Realm of Terror
+  rotate: false
+  xy: 544, 264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Rogues
   rotate: false
-  xy: 760, 588
+  xy: 652, 372
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/The Bough
   rotate: false
-  xy: 976, 696
+  xy: 868, 480
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Westmarch
   rotate: false
-  xy: 544, 48
+  xy: 1192, 696
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+ReligionIcons/Askari
+  rotate: false
+  xy: 1300, 756
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Druidism
+  rotate: false
+  xy: 818, 216
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Light
+  rotate: false
+  xy: 926, 324
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Matriarchy
+  rotate: false
+  xy: 976, 374
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Rathma
+  rotate: false
+  xy: 1142, 540
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Triune
+  rotate: false
+  xy: 1192, 590
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Viz-jun
+  rotate: false
+  xy: 1250, 648
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Vizjerei
+  rotate: false
+  xy: 1300, 708
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Xiansai
+  rotate: false
+  xy: 1348, 756
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Yshari
+  rotate: false
+  xy: 760, 110
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+ReligionIcons/Zakarum
+  rotate: false
+  xy: 1348, 708
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
 ResourceIcons/Grain
   rotate: false
-  xy: 1581, 912
+  xy: 1581, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Milk
   rotate: false
-  xy: 436, 480
+  xy: 652, 696
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Mineral
   rotate: false
-  xy: 544, 588
+  xy: 328, 264
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Pigs
   rotate: false
-  xy: 760, 696
+  xy: 544, 372
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ResourceIcons/Rune Stones
   rotate: false
-  xy: 328, 48
+  xy: 868, 588
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -356,35 +440,35 @@ StatIcons/Culture
   index: -1
 StatIcons/Food
   rotate: false
-  xy: 1473, 912
+  xy: 1473, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 StatIcons/Happiness
   rotate: false
-  xy: 220, 668
+  xy: 220, 560
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 StatIcons/Malcontent
   rotate: false
-  xy: 328, 480
+  xy: 544, 696
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 StatIcons/Production
   rotate: false
-  xy: 436, 264
+  xy: 868, 696
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 StatIcons/Science
   rotate: false
-  xy: 436, 156
+  xy: 976, 696
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -461,91 +545,91 @@ TechIcons/Despair
   index: -1
 TechIcons/Early Alchemy
   rotate: false
-  xy: 112, 128
+  xy: 825, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Early Engineering
   rotate: false
-  xy: 825, 804
+  xy: 933, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Early Mechanization
   rotate: false
-  xy: 933, 912
+  xy: 112, 20
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Early Metallurgy
   rotate: false
-  xy: 112, 20
+  xy: 933, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Fanatism
   rotate: false
-  xy: 1257, 804
+  xy: 1365, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Feudal Reformation
   rotate: false
-  xy: 1365, 804
+  xy: 1473, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Imperial Power
   rotate: false
-  xy: 220, 128
+  xy: 220, 20
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Magical Stones
   rotate: false
-  xy: 436, 696
+  xy: 436, 588
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Manufactories
   rotate: false
-  xy: 436, 588
+  xy: 328, 372
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Siege Machines
   rotate: false
-  xy: 544, 264
+  xy: 436, 48
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Stoneworking
   rotate: false
-  xy: 868, 588
+  xy: 760, 372
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Theocracy
   rotate: false
-  xy: 652, 264
+  xy: 544, 48
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Tradition
   rotate: false
-  xy: 760, 372
+  xy: 652, 156
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -559,497 +643,504 @@ TileSets/FantasyHex/CrosshatchHexagon
   index: -1
 TileSets/FantasyHex/Tiles/Aluminum
   rotate: false
-  xy: 818, 328
+  xy: 1396, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ancient ruins
   rotate: false
-  xy: 868, 378
+  xy: 760, 66
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ancient ruins-Jungle
   rotate: false
-  xy: 868, 378
+  xy: 760, 66
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ancient ruins-Snow
   rotate: false
-  xy: 868, 378
+  xy: 760, 66
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ancient ruins2
   rotate: false
-  xy: 926, 436
+  xy: 1396, 716
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ancient ruins-Sand
   rotate: false
-  xy: 926, 436
+  xy: 1396, 716
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ancient ruins3
   rotate: false
-  xy: 926, 436
+  xy: 1396, 716
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Atoll
   rotate: false
-  xy: 976, 494
+  xy: 1436, 768
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Citrus
   rotate: false
-  xy: 1034, 552
+  xy: 1436, 732
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Coal
   rotate: false
-  xy: 1084, 594
+  xy: 1476, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Coast
   rotate: false
-  xy: 1142, 660
+  xy: 1516, 768
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Copper
   rotate: false
-  xy: 1192, 712
+  xy: 1556, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Dead Fields
   rotate: false
-  xy: 1240, 760
+  xy: 1596, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Dead Fields+Forest
   rotate: false
-  xy: 652, 114
+  xy: 1636, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Dead Fields+Hill
   rotate: false
-  xy: 1280, 760
+  xy: 1676, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Deer
   rotate: false
-  xy: 652, 70
+  xy: 1716, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Fish
   rotate: false
-  xy: 1320, 760
+  xy: 1796, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Flood plains
   rotate: false
-  xy: 1360, 768
+  xy: 1836, 768
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Forest
   rotate: false
-  xy: 1400, 760
+  xy: 1876, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/GrasslandForest
   rotate: false
-  xy: 1400, 760
+  xy: 1876, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Forest2
   rotate: false
-  xy: 1440, 760
+  xy: 1916, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Forest3
   rotate: false
-  xy: 1480, 760
+  xy: 1956, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Frostbite
   rotate: false
-  xy: 1520, 760
+  xy: 328, 4
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Frostbite+Hill
   rotate: false
-  xy: 1560, 760
+  xy: 368, 4
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Furs
   rotate: false
-  xy: 1600, 768
+  xy: 408, 12
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Gems
   rotate: false
-  xy: 1640, 768
+  xy: 448, 12
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Gold Ore
   rotate: false
-  xy: 1680, 760
+  xy: 488, 4
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Grain
   rotate: false
-  xy: 1720, 760
+  xy: 528, 4
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Grassland
   rotate: false
-  xy: 1760, 768
+  xy: 568, 12
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Grassland+Jungle
   rotate: false
-  xy: 1800, 760
+  xy: 608, 4
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Green Fields
   rotate: false
-  xy: 1840, 760
+  xy: 648, 4
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Green Fields+Forest
   rotate: false
-  xy: 1880, 760
+  xy: 688, 4
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Green Fields+Hill
   rotate: false
-  xy: 1920, 760
+  xy: 728, 4
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Horses
   rotate: false
-  xy: 1960, 760
+  xy: 1996, 760
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ice
   rotate: false
-  xy: 328, 12
+  xy: 1436, 696
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Incense
   rotate: false
-  xy: 368, 12
+  xy: 1396, 680
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Iron
   rotate: false
-  xy: 408, 4
+  xy: 768, 22
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ivory
   rotate: false
-  xy: 448, 4
+  xy: 800, 66
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Jungle
   rotate: false
-  xy: 488, 4
+  xy: 1516, 724
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Lakes
   rotate: false
-  xy: 528, 12
+  xy: 1556, 724
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Lakes2
   rotate: false
-  xy: 568, 12
+  xy: 1596, 724
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Marble
   rotate: false
-  xy: 608, 4
+  xy: 1636, 716
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Marsh
   rotate: false
-  xy: 908, 378
+  xy: 1676, 716
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Milk
   rotate: false
-  xy: 1034, 508
+  xy: 1716, 716
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mineral
   rotate: false
-  xy: 1124, 594
+  xy: 1756, 724
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Mountain
   rotate: false
-  xy: 652, 26
+  xy: 1796, 716
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Nitter
   rotate: false
-  xy: 1192, 676
+  xy: 1836, 732
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Oasis
   rotate: false
-  xy: 1360, 732
+  xy: 1876, 724
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Ocean
   rotate: false
-  xy: 1760, 732
+  xy: 1916, 724
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Pigs
   rotate: false
-  xy: 818, 292
+  xy: 1956, 724
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/River-Bottom
   rotate: false
-  xy: 808, 256
+  xy: 1836, 696
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/River-BottomLeft
   rotate: false
-  xy: 976, 458
+  xy: 1876, 688
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/River-BottomRight
   rotate: false
-  xy: 1016, 472
+  xy: 1916, 688
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Rotten Fish
   rotate: false
-  xy: 1056, 472
+  xy: 1956, 688
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Rune Stones
   rotate: false
-  xy: 2000, 760
+  xy: 1996, 680
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Salt
   rotate: false
-  xy: 700, 162
+  xy: 1756, 680
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Shore
   rotate: false
-  xy: 966, 422
+  xy: 1796, 680
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Shore2
   rotate: false
-  xy: 948, 386
+  xy: 1836, 660
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Silver
   rotate: false
-  xy: 858, 328
+  xy: 1876, 644
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Snow
   rotate: false
-  xy: 858, 292
+  xy: 1916, 652
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Snow Biome
   rotate: false
-  xy: 898, 334
+  xy: 1956, 644
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Snow Biome+Hill
   rotate: false
-  xy: 898, 290
+  xy: 1916, 608
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Stone
   rotate: false
-  xy: 848, 248
+  xy: 916, 270
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Sugar
   rotate: false
-  xy: 888, 254
+  xy: 1300, 672
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Tundra
   rotate: false
-  xy: 988, 386
+  xy: 1340, 672
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Uranium
   rotate: false
-  xy: 1074, 544
+  xy: 1298, 628
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Wastes
   rotate: false
-  xy: 1114, 558
+  xy: 1338, 636
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Wastes+Hill
   rotate: false
-  xy: 1114, 522
+  xy: 1034, 396
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Wine
   rotate: false
-  xy: 1006, 422
+  xy: 1024, 360
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/Wood
   rotate: false
-  xy: 938, 334
+  xy: 1132, 486
   size: 32, 36
   orig: 32, 36
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/Warrior
+TileSets/FantasyHex/Units/Doom Knight
   rotate: false
-  xy: 1074, 508
+  xy: 1756, 768
+  size: 32, 28
+  orig: 32, 28
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Pit Lord
+  rotate: false
+  xy: 1996, 724
   size: 32, 28
   orig: 32, 28
   offset: 0, 0
@@ -1082,142 +1173,184 @@ UnitIcons/Cog
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Elite Brute
+UnitIcons/Doom Knight
   rotate: false
-  xy: 1041, 912
+  xy: 4, 20
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Elite Crossbowman
+UnitIcons/Elite Brute
   rotate: false
   xy: 1041, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Elite Skirmisher
+UnitIcons/Elite Crossbowman
   rotate: false
   xy: 1149, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Evoker
+UnitIcons/Elite Skirmisher
   rotate: false
   xy: 1149, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Evoker
+  rotate: false
+  xy: 1257, 912
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 UnitIcons/Frontier Guard
   rotate: false
-  xy: 1473, 804
+  xy: 1581, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Horadrim
   rotate: false
-  xy: 1689, 804
+  xy: 1797, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/The Horadric Vault
   rotate: false
-  xy: 1689, 804
+  xy: 1797, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/Horadric Oath
   rotate: false
-  xy: 1689, 804
+  xy: 1797, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Patriarch
   rotate: false
-  xy: 1797, 804
+  xy: 1905, 912
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Ship
   rotate: false
-  xy: 1905, 912
+  xy: 1905, 804
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Holy Summoner
   rotate: false
-  xy: 220, 452
+  xy: 220, 344
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Huntress
   rotate: false
-  xy: 220, 236
+  xy: 220, 128
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Lunatic
+  rotate: false
+  xy: 328, 480
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Merciful Monk
   rotate: false
-  xy: 328, 372
+  xy: 544, 588
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mounted Knight
   rotate: false
-  xy: 652, 696
+  xy: 436, 372
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ottoman Sipahi
   rotate: false
-  xy: 328, 264
+  xy: 544, 480
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Paladin
   rotate: false
-  xy: 436, 372
+  xy: 652, 588
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Penitent Knight
   rotate: false
-  xy: 652, 588
+  xy: 328, 156
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Pestilent Witch
+  rotate: false
+  xy: 436, 264
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Pit Lord
+  rotate: false
+  xy: 652, 480
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Prince
   rotate: false
-  xy: 328, 156
+  xy: 760, 588
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Pure Soldier
   rotate: false
-  xy: 544, 372
+  xy: 328, 48
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Purifier
   rotate: false
-  xy: 652, 480
+  xy: 436, 156
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Undead
+  rotate: false
+  xy: 868, 372
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Zombified Knight
+  rotate: false
+  xy: 652, 48
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
