@@ -5,60 +5,6 @@
 //		"innerColor": [255,255,255]
 	},
 	{
-		"name": "Tristram",
-		"leaderName": "Archbishop Lazarus",
-		"adjective": ["Tristram"],
-		"startBias": ["None"],
-		"preferredVictoryType":"Domination",
-
-		"startIntroPart1": "",
-		"startIntroPart2": "",
-
-		"declaringWar": "You are in my way, you must be destroyed.",
-		"attacked": "As a matter of fact I too grow weary of peace.",
-		"defeated": "You have somehow become my undoing! What kind of beast are you?",
-		"introduction": "Hello stranger!",
-
-		"neutralHello": "Greetings!",
-		"hateHello": "What?",
-
-		"tradeRequest": "My friend, does this seem reasonable to you?",
-
-		"outerColor": [255, 43, 43],
-		"innerColor": [5, 3, 3],
-		"uniqueName": "The Wounded Heart of Sanctuary",
-		"uniques": ["Demonic","Will not be chosen for new games"],
-		"cities": ["Tristram","Old Tristram","Cathedral Grounds","Leoric's Manor","Griswold's Forge","Adria's Hut","Cain's Study","Wirt's Camp","The Butcher's Lair","The Cursed Cellar","The Fallen Well"],
-        "spyNames": ["Leah"]
-    },
-	{
-		"name": "The High Heavens",
-		"leaderName": "Imperius",
-		"adjective": ["The High Heavens"],
-		"startBias": ["None"],
-		"preferredVictoryType":"Domination",
-
-		"startIntroPart1": "",
-		"startIntroPart2": "",
-
-		"declaringWar": "You are in my way, you must be destroyed.",
-		"attacked": "As a matter of fact I too grow weary of peace.",
-		"defeated": "You have somehow become my undoing! What kind of beast are you?",
-		"introduction": "Hello stranger!",
-
-		"neutralHello": "Greetings!",
-		"hateHello": "What?",
-
-		"tradeRequest": "My friend, does this seem reasonable to you?",
-
-		"outerColor": [255, 255, 255],
-		"innerColor": [0, 64, 161],
-		"uniqueName": "Eternal Light",
-		"uniques": ["Angelical","Will not be chosen for new games"],
-		"cities": ["Crystal Arch","Silver Spire","Valor's Reach","Justice's Crown","Hope's Ascent","Wisdom's Hollow","Fate's Loom","Empyrean Gate","Radiant Bastion","Celestial Vault"],
-        "spyNames": ["Leah"]
-    },
-	{
 		"name": "Kehjistan",
 		"personality": "High Mage Hakan I",
 		"leaderName": "Hakan I",
@@ -292,6 +238,124 @@
 		"uniqueName": "Coven of Terror",
 		"uniques": ["Nephalem","Cannot build [Crusader] units","Cannot build [Monk] units","[+1 Production] from every [Shrine]","[+1 Faith] in cities on [Dead Fields] tiles","[+25]% Spread Religion Strength","[+20]% Production when constructing [Melee] units [in all cities]"],
 		"cities": ["Chaos Sanctuary","The Black Abyss","Temple of Love","The Labyrinth","River of Flame","Hellforge","Cathedral of Tristram","City of the Damned","Plains of Despair","Outer Steppes","Pit of Acheron","Infernal Pit","Abaddon","Altar of Terror","Citadel of Dread","Spire of Terror","Chasm of Nightmares","Mefis's Sanctum","Bastion of Dread"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "Realm of Anguish",
+		"leaderName": "Andariel",
+		"personality": "Andariel",
+		"adjective": ["Anguished"],
+		"startBias": ["Wastes"],
+		"preferredVictoryType":"Domination",
+		"favoredReligion": "Triune",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [41, 31, 56],
+		"innerColor": [149, 247, 96],
+		"uniqueName": "Poisoned Embrace",
+		"uniques": ["Cannot build [Crusader] units","Cannot build [Monk] units","[+15]% Strength <vs [Wounded] units>","[+1 Food] from every [Wastes]"],
+		"cities": ["Bitter Shrine","Vile Nest","Hall of Torment","Thorned Hollow","Mire of Sighs","Sorrow's Edge","Black Fen","Chamber of Agony","Weeping Chasm","The Brood-Gate"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "The Khazra",
+		"leaderName": "Gharbad",
+		"personality": "Gharbad",
+		"adjective": ["Khazra"],
+		"startBias": ["Hill"],
+		"preferredVictoryType":"Domination",
+		"favoredReligion": "Triune",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [69, 57, 56],
+		"innerColor": [232, 218, 218],
+		"uniqueName": "Pact of the Four Clans",
+		"uniques": ["Cannot build [Crusader] units","Cannot build [Monk] units",
+		"[+20]% Production when constructing [Melee] units [in all cities] <when not at war>","[+20]% Production when constructing [Ranged] units [in all cities] <when not at war>",
+	    "[+15]% Strength <vs [Wounded] units> <when at war>"],
+		"cities": ["Flesh Clan Camp","Stone Clan Hold","Fire Clan Hearth","Night Clan Hollow","Gharbad's Forge","The Goat Shrine","Catacomb Crossing","Horned Totem","Umbaru Ruins","The Bleating Dark"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "Legion of Sin",
+		"leaderName": "Azmodan",
+		"personality": "Azmodan",
+		"adjective": ["Sinners"],
+		"startBias": ["None"],
+		"preferredVictoryType":"Domination",
+		"favoredReligion": "Triune",
+
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [43, 19, 19],
+		"innerColor": [255, 227, 89],
+		"uniqueName": "The Dark Exile",
+		"uniques": ["Cannot build [Crusader] units","Cannot build [Monk] units","[+20]% Strength <vs cities> <when attacking>","Great General provides double combat bonus"],
+		"cities": ["Citadel of Sin","The Iron Crucible","Bastion of Pride","Gate of Greed","Furnace of Wrath","Hall of Lust","Sloth's Mire","Gluttony's Maw","Envy's Watch","The Black Anvil"],
+        "spyNames": ["Leah"]
+    },
+	{
+		"name": "The Restless",
+		"leaderName": "Jered Cain",
+		"personality": "Jered Cain",
+		"adjective": ["Restless"],
+		"startBias": ["None"],
+		"preferredVictoryType":"Domination",
+		"favoredReligion": "Triune",
+
+		"startIntroPart1": "Centuries before Leoric arrived in Khanduras, the Horadrim built the labyrinth beneath Tristram to guard Diablo's Soulstone, burying countless heroes and guardians in the catacombs. As Diablo's influence leaked from the stone, those ancient buried warriors awoke as skeleton legions.",
+		"startIntroPart2": "",
+
+		"declaringWar": "You are in my way, you must be destroyed.",
+		"attacked": "As a matter of fact I too grow weary of peace.",
+		"defeated": "You have somehow become my undoing! What kind of beast are you?",
+		"introduction": "Hello stranger!",
+
+		"neutralHello": "Greetings!",
+		"hateHello": "What?",
+
+		"tradeRequest": "My friend, does this seem reasonable to you?",
+
+		"outerColor": [29, 30, 43],
+		"innerColor": [216, 217, 237],
+		"uniqueName": "Relic Guardians",
+		"uniques": ["Cannot build [Crusader] units","Cannot build [Monk] units","[+100]% [Culture] from City-States","[+100]% [Science] from City-States","[+25]% [Culture] from every [Chamber]"],
+		"cities": ["The Bone Chamber","Cursed Catacombs","Hall of Heroes","Tomb of Zhar","Chamber of Bone","The Sunken Vault","Crypt of Ancients","Ashen Sepulcher","The Hollow Nave","Burial Vault"],
         "spyNames": ["Leah"]
     },
 	////// City States
