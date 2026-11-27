@@ -8,21 +8,9 @@
 		"techs": [
 			{
 				"name": "Horadric Oath",
-				"row": 1,
+				"row": 3,
 				"quote": "",
-				"uniques": ["Only available <for [Nephalem] Civilizations>"]
-			},
-			{
-				"name": "Evil Preparation",
-				"row": 9,
-				"quote": "",
-				"uniques": ["Only available <for [Demonic] Civilizations>"]
-			},
-			{
-				"name": "Pure Oration",
-				"row": 13,
-				"quote": "",
-				"uniques": ["Only available <for [Angelical] Civilizations>"]
+				"uniques": ["[+10]% [Food] [in this city]"]
 			}
 		]
 	},
@@ -35,6 +23,12 @@
 		"techs": [
 			{
 				"name": "Tradition",
+				"row": 7,
+				"prerequisites": ["Horadric Oath"],
+				"quote": ""
+			},
+			{
+				"name": "Fish Trap",
 				"row": 1,
 				"prerequisites": ["Horadric Oath"],
 				"quote": ""
@@ -61,8 +55,15 @@
 		"wonderCost": 285,
 		"techs": [
 			{
-				"name": "Theocracy",
+				"name": "Aquaculture & Sailing",
 				"row": 1,
+				"uniques":["Enables embarkation for land units"],
+				"prerequisites": ["Fish Trap"],
+				"quote": ""
+			},
+			{
+				"name": "Theocracy",
+				"row": 7,
 				"prerequisites": ["Tradition"],
 				"quote": ""
 			},
@@ -100,6 +101,12 @@
 				"quote": ""
 			},
 			{
+				"name": "Clinker",
+				"row": 1,
+				"prerequisites": ["Aquaculture & Sailing"],
+				"quote": ""
+			},
+			{
 				"name": "Architecture",
 				"row": 3,
 				"prerequisites": ["Early Engineering"],
@@ -113,7 +120,7 @@
 			},
 			{
 				"name": "Philosophy",
-				"row": 1,
+				"row": 7,
 				"prerequisites": ["Theocracy"],
 				"quote": ""
 			}
@@ -128,6 +135,13 @@
 		"buildingCost": 360,
 		"wonderCost": 485,
 		"techs": [
+			{
+				"name": "Cartography",
+				"row": 1,
+				"uniques":["Enables [Embarked] units to enter ocean tiles"],
+				"prerequisites": ["Clinker"],
+				"quote": ""
+			},
 			{
 				"name": "Fanatism",
 				"row": 2,
@@ -149,7 +163,6 @@
 			{
 				"name": "Arcane Metallurgy",
 				"row": 4,
-				"uniques":["Enables embarkation for land units"],
 				"prerequisites": ["Craftsmanship"],
 				"quote": ""
 			}
@@ -165,6 +178,12 @@
 		"wonderCost": 585,
 		"techs": [
 			{
+				"name": "Rigging",
+				"row": 1,
+				"prerequisites": ["Cartography"],
+				"quote": ""
+			},
+			{
 				"name": "Ambition",
 				"row": 2,
 				"prerequisites": ["Fanatism"],
@@ -179,7 +198,6 @@
 			{
 				"name": "Advanced Metallurgy",
 				"row": 4,
-				"uniques":["Enables [Embarked] units to enter ocean tiles"],
 				"prerequisites": ["Arcane Metallurgy","Feudal Reformation"],
 				"quote": ""
 			}
@@ -251,6 +269,12 @@
 				"name": "Despair",
 				"row": 2,
 				"prerequisites": ["Guilds"],
+				"quote": ""
+			},
+			{
+				"name": "Naval Gunnery",
+				"row": 1,
+				"prerequisites": ["Rigging"],
 				"quote": ""
 			},
 			{

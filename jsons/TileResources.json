@@ -8,6 +8,95 @@
 		"uniques": ["Generated on every [25] tiles <in [Green Fields] tiles>"]
 	},
 	{
+    "name": "Flatfish",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Coast"],
+    "food": 1,
+    "improvement": "Fish Pen",
+    "uniques": ["Generated on every [45] tiles <in [Coast] tiles>"]
+  },
+  {
+    "name": "Whale",
+    "resourceType": "Luxury",
+    "terrainsCanBeFoundOn": ["Ocean"],
+    "food": 1,
+	"gold":2,
+    "improvement": "Fish Pen",
+    "uniques": ["Generated on every [270] tiles <in [Ocean] tiles>"]
+  },
+  {
+    "name": "Seabream",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Coast"],
+    "food": 2,
+    "improvement": "Fish Pen",
+    "uniques": ["Generated on every [60] tiles <in [Coast] tiles>"]
+  },
+  {
+    "name": "Mullet",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Coast"],
+    "food": 1,
+    "improvement": "Fish Pen",
+    "uniques": ["Generated on every [40] tiles <in [Coast] tiles>"]
+  },
+  {
+    "name": "Salema",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Coast"],
+    "food": 1,
+    "improvement": "Fish Pen",
+    "uniques": ["Generated on every [50] tiles <in [Coast] tiles>"]
+  },
+  {
+    "name": "Cod",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Ocean"],
+    "food": 2,
+    "improvement": "Fish Pen",
+    "uniques": ["Generated on every [45] tiles <in [Ocean] tiles>"]
+  },
+  {
+    "name": "Skate",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Ocean"],
+    "food": 1,
+    "improvement": "Fish Pen",
+    "uniques": ["Generated on every [55] tiles <in [Ocean] tiles>"]
+  },
+  {
+    "name": "Garfish",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Coast"],
+    "food": 1,
+    "improvement": "Fish Pen",
+    "uniques": ["Generated on every [55] tiles <in [Coast] tiles>"]
+  },
+  {
+    "name": "Carp",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Lakes"],
+    "food": 1,
+    "improvement": "Pen",
+    "uniques": ["Generated on every [30] tiles <in [Lakes] tiles>"]
+  },
+  {
+    "name": "Tilapia",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Lakes"],
+    "food": 1,
+    "improvement": "Pen",
+    "uniques": ["Generated on every [30] tiles <in [Lakes] tiles>"]
+  },
+  {
+    "name": "Salmon",
+    "resourceType": "Bonus",
+    "terrainsCanBeFoundOn": ["Lakes"],
+    "food": 1,
+    "improvement": "Pen",
+    "uniques": ["Generated on every [30] tiles <in [Lakes] tiles>"]
+  },
+	{
 		"name": "Milk",
 		"resourceType": "Bonus",
 		"terrainsCanBeFoundOn": ["Green Fields"],

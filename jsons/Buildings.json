@@ -84,6 +84,16 @@
 			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
 	},
 	{
+		"name": "War Pit",
+		"uniqueTo":"Realm of Anguish",
+		"replaces":"Watchfire",
+		"requiredBuilding": "Watch",
+		"hurryCostModifier": 40,
+		"requiredTech": "Horadric Oath",
+		"uniques": ["[+10]% Production when constructing [Soldier] units [in this city]","[+10]% [Food] [in this city]","[+10]% [Production] [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
 		"name": "Shrine",
 		"faith": 1,
 		"hurryCostModifier": 40,
@@ -109,6 +119,59 @@
 		"hurryCostModifier": 40,
 		"requiredTech": "Philosophy",
 		"uniques": ["[+3]% [Faith] [in this city]","[+10]% Production when constructing [Sorcerer] units [in this city]","[+10]% Production when constructing [Monk] units [in this city]",
+			"Requires at least [2] population"]
+	},
+	{
+		"name": "Fishing House",
+		"food": 1,
+		"hurryCostModifier": 40,
+		"maintenance": 1,
+		"requiredTech": "Fish Trap",
+		"uniques": ["Must be next to [Coast]","[+3]% [Food] [in this city]",
+			"Requires at least [2] population"]
+	},
+	{
+		"name": "Fish Farm Nets",
+		"requiredNearbyImprovedResources": ["Flatfish","Whale","Seabream","Mullet","Salema","Cod","Skate","Garfish"],
+		"food": 1,
+		"maintenance": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Aquaculture & Sailing",
+		"uniques": ["Must be next to [Coast]","[+6]% [Production] [in this city]","[+6]% [Happiness] [in this city]",
+			"Requires at least [3] population"]
+	},
+	{
+		"name": "Lighthouse",
+		"gold": 2,
+		"hurryCostModifier": 40,
+		"requiredTech": "Clinker",
+		"uniques": ["Must be next to [Coast]","[+6]% [Production] [in this city]",
+			"Requires at least [3] population"]
+	},
+	{
+		"name": "Harbor",
+		"production": 2,
+		"maintenance": 4,
+		"hurryCostModifier": 40,
+		"requiredTech": "Cartography",
+		"uniques": ["Must be next to [Coast]","[+16]% [Production] [in this city]",
+			"Requires at least [3] population"]
+	},
+	{
+		"name": "Protected Fishing Area",
+		"science": 2,
+		"maintenance": 8,
+		"hurryCostModifier": 40,
+		"requiredTech": "Rigging",
+		"uniques": ["Must be next to [Coast]","[+16]% [Science] [in this city]",
+			"Requires at least [3] population"]
+	},
+	{
+		"name": "Lake Fishing House",
+		"food": 1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Fish Trap",
+		"uniques": ["Must be next to [Lakes]","[+3]% [Food] [in this city]",
 			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
 	},
 	{
@@ -145,6 +208,17 @@
 		"hurryCostModifier": 40,
 		"requiredTech": "Astronomy & Portals",
 		"uniques": ["[+3]% [Science] [in this city]",
+			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "Crypt",
+		"uniqueTo":"The Restless",
+		"replaces":"Library",
+		"science": 2,
+		"maintenance":1,
+		"hurryCostModifier": 40,
+		"requiredTech": "Astronomy & Portals",
+		"uniques": ["[+3]% [Science] [in this city]","[+20]% Production when constructing [Culture] wonders [in this city]","[+20]% Production when constructing [Science] wonders [in this city]",
 			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
 	},
 	{
@@ -337,15 +411,25 @@
 		"hurryCostModifier": 40,
 		"requiredTech": "Imperial Power",
 		"uniques": ["Provides [4] [Mineral]",
-			"Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+			"Requires at least [2] population"]
 	},
 	{
 		"name": "Walls",
-		"cityHealth": 20,
+		"cityHealth": 50,
 		"requiredBuilding": "Earth Oven",
 		"hurryCostModifier": 40,
 		"requiredTech": "Early Engineering",
-		"uniques": ["Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+		"uniques": ["Requires at least [2] population"]
+	},
+	{
+		"name": "Corpse Walls",
+		"uniqueTo":"The Khazra",
+		"replaces":"Walls",
+		"cityHealth": 50,
+		"requiredBuilding": "Earth Oven",
+		"hurryCostModifier": 40,
+		"requiredTech": "Early Engineering",
+		"uniques": ["[+1 Gold, +2 Production] per [3] population [in this city]","Requires at least [2] population"]
 	},
 	{
 		"name": "Castle",
@@ -354,7 +438,7 @@
 		"requiredBuilding": "Walls",
 		"hurryCostModifier": 40,
 		"requiredTech": "Castles",
-		"uniques": ["Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+		"uniques": ["Requires at least [2] population"]
 	},
 	{
 		"name": "Armory",
@@ -363,6 +447,16 @@
 		"hurryCostModifier": 40,
 		"requiredTech": "Manufactories",
 		"uniques": ["Provides [2] [Mineral]","Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
+	},
+	{
+		"name": "War Forge",
+		"uniqueTo":"Legion of Sin",
+		"replaces":"Armory",
+		"maintenance": 1,
+		"production": 3,
+		"hurryCostModifier": 40,
+		"requiredTech": "Manufactories",
+		"uniques": ["Provides [2] [Mineral]","[+15]% [Production] [in this city]","Requires at least [2] population","Only available <for [Nephalem] Civilizations>"]
 	},
 	{
 		"name": "Royal Armory",

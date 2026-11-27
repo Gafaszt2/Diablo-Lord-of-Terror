@@ -8,6 +8,15 @@
 		"shortcutKey": "P"
 	},
 	{
+		"name": "Fish Pen",
+		"turnsToBuild": 1,
+		"terrainsCanBeBuiltOn": ["Coast"],
+		"food": 1,
+		"techRequired": "Aquaculture & Sailing",
+		"uniques": ["[+1 Gold] <after discovering [Cartography]>", "Can only be built to improve a resource", "Pillaging this improvement yields approximately [+10 Gold]"],
+		"shortcutKey": "F"
+	},
+	{
 		"name": "Dredge",
 		"terrainsCanBeBuiltOn": ["Hill","Forest"],
 		"production": 1,

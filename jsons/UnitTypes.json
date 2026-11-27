@@ -67,6 +67,10 @@
         "movementType": "Land"
     },
     {
+        "name": "Civilian Water", // Non warriors
+        "movementType": "Land"
+    },
+    {
         "name": "Soldier", // Non specified class
         "movementType": "Land"
     },

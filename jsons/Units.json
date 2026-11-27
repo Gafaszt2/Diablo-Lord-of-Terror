@@ -3,7 +3,7 @@
 		"name": "Missionary",
 		"requiredTech":"Theocracy",
 		"unitType": "Civilian",
-		"uniques": ["Only available <for [Nephalem] Civilizations>","Limited to [2] per Civilization",
+		"uniques": ["Limited to [2] per Civilization",
             "Can Spread Religion <for [4] movement> <[2] times> <after which this unit is consumed>",
             "May enter foreign tiles without open borders, but loses [250] religious strength each turn it ends there",
 			"Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
@@ -15,7 +15,7 @@
 		"name": "Inquisitor",
 		"requiredTech":"Theocracy",
 		"unitType": "Civilian",
-		"uniques": ["Only available <for [Nephalem] Civilizations>","Prevents spreading of religion to the city it is next to","Limited to [2] per Civilization",
+		"uniques": ["Prevents spreading of religion to the city it is next to","Limited to [2] per Civilization",
 			"Can remove other religions from cities <in [Friendly] tiles> <once> <after which this unit is consumed>",
             "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
 			"[+1] Sight", "Only available <when religion is enabled>", "Unbuildable", "Religious Unit"
@@ -26,7 +26,7 @@
 		"name": "Great Prophet",
 		"requiredTech":"Theocracy",
 		"unitType": "Civilian",
-		"uniques": ["Only available <for [Nephalem] Civilizations>","Limited to [1] per Civilization",
+		"uniques": ["Limited to [1] per Civilization",
             "Can instantly construct a [Altar] improvement <by consuming this unit> <if it hasn't used other actions yet>",
             "Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
 			"Removes other religions when spreading religion",
@@ -45,7 +45,7 @@
 		"replaces":"Great Prophet",
 		"requiredTech":"Theocracy",
 		"unitType": "Civilian",
-		"uniques": ["Only available <for [Nephalem] Civilizations>","Limited to [1] per Civilization","[+10]% Strength bonus for [{Military} {Land}] units within [2] tiles",
+		"uniques": ["Limited to [1] per Civilization","[+10]% Strength bonus for [{Military} {Land}] units within [2] tiles",
             "Can instantly construct a [Altar] improvement <by consuming this unit> <if it hasn't used other actions yet>",
             "Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
 			"Removes other religions when spreading religion",
@@ -81,7 +81,7 @@
 		"name": "Great Horadrim",
 		"requiredTech":"Arcane Metallurgy",
 		"unitType": "Civilian",
-		"uniques": ["Only available <for [Nephalem] Civilizations>","Limited to [1] per Civilization",
+		"uniques": ["Limited to [1] per Civilization",
             "Can instantly construct a [Chamber] improvement <by consuming this unit> <if it hasn't used other actions yet>",
             "Is part of Great Person group [Horadrim]",
 			"May enter foreign tiles without open borders", "[-1] Sight", "Great Person - [Horadrim]",
@@ -95,7 +95,7 @@
 		"unitType": "Civilian",
 		"movement": 2,
 		"cost": 126,
-		"uniques": ["Only available <for [Nephalem] Civilizations>",
+		"uniques": [
 			"Founds a new city <by consuming this unit>", "Excess Food converted to Production when under construction",
 			"Requires at least [3] population"],
 		"hurryCostModifier": 20
@@ -105,7 +105,7 @@
 		"unitType": "Civilian",
 		"movement": 2,
 		"strength": 1,
-		"uniques": ["Only available <for [Nephalem] Civilizations>",
+		"uniques": [
 		"Can build [Land] improvements on tiles","Automation is a primary action"],
 		"cost": 70
 	},
@@ -116,7 +116,7 @@
 		"unitType": "Rogue",
 		"strength": 3,
 		"movement": 3,
-		"uniques": ["Only available <for [Nephalem] Civilizations>","[+1] Sight"
+		"uniques": ["[+1] Sight"
 		],
 		"cost": 80
 	},
@@ -128,7 +128,6 @@
 		"movement": 2,
 		"strength": 3,
 		"rangedStrength": 4,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
 		"cost": 80
 	},
 	{
@@ -141,7 +140,7 @@
 		"movement": 3,
 		"strength": 3,
 		"rangedStrength": 4,
-		"uniques": ["Only available <for [Nephalem] Civilizations>","[+1] Sight"],
+		"uniques": ["[+1] Sight"],
 		"cost": 80
 	},
 	{
@@ -153,8 +152,6 @@
 		"movement": 2,
 		"strength": 6,
 		"rangedStrength": 8,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"
-		],
 		"cost": 80
 	},
 	{
@@ -166,8 +163,6 @@
 		"movement": 2,
 		"strength": 16,
 		"rangedStrength": 21,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"
-		],
 		"cost": 80
 	},
 	{
@@ -177,8 +172,6 @@
 		"movement": 2,
 		"strength": 34,
 		"rangedStrength": 42,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"
-		],
 		"cost": 460
 	},
 	{
@@ -188,8 +181,6 @@
 		"unitType": "Soldier",
 		"movement": 2,
 		"strength": 6,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"
-		],
 		"cost": 90
 	},
 	{
@@ -200,7 +191,6 @@
 		"obsoleteTech": "Imperial Power",
 		"movement": 2,
 		"strength": 10,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
 		"cost": 130
 	},
 	{
@@ -211,7 +201,6 @@
 		"obsoleteTech": "Advanced Metallurgy",
 		"movement": 2,
 		"strength": 17,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
 		"cost": 130
 	},
 	{
@@ -222,7 +211,19 @@
 		"obsoleteTech": "Education",
 		"movement": 2,
 		"strength": 27,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"cost": 130
+	},
+	{
+		"name": "Cursed Skeleton",
+		"replaces": "Swordsman",
+		"uniqueTo": "The Restless",
+		"upgradesTo":"Longswordsman",
+		"unitType": "Brawler",
+		"requiredTech": "Advanced Metallurgy",
+		"obsoleteTech": "Education",
+		"movement": 2,
+		"strength": 27,
+		"uniques":["[1] additional attacks per turn"],
 		"cost": 130
 	},
 	{
@@ -235,7 +236,6 @@
 		"obsoleteTech": "Education",
 		"movement": 2,
 		"strength": 29,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
 		"cost": 130
 	},
 	{
@@ -244,8 +244,28 @@
 		"requiredTech": "Education",
 		"movement": 2,
 		"strength": 40,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"
-		],
+		"cost": 460
+	},
+	{
+		"name": "Tuarana Lancer",
+		"uniqueTo":"Realm of Anguish",
+		"replaces":"Longswordsman",
+		"unitType": "Soldier",
+		"requiredTech": "Education",
+		"movement": 2,
+		"strength": 40,
+		"uniques":["[+1] Sight","[+15]% Strength <when fighting in [Wastes] tiles>"],
+		"cost": 460
+	},
+	{
+		"name": "Hellspawn",
+		"uniqueTo":"Legion of Sin",
+		"replaces":"Longswordsman",
+		"unitType": "Brawler",
+		"requiredTech": "Education",
+		"movement": 2,
+		"strength": 40,
+		"uniques":["[-15]% Strength for enemy [Monk] units in adjacent [All] tiles","[-15]% Strength for enemy [Crusader] units in adjacent [All] tiles"],
 		"cost": 460
 	},
 	{
@@ -257,7 +277,7 @@
 		"requiredTech": "Imperial Power",
 		"movement": 2,
 		"strength": 20,
-		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		"uniques": ["Consumes [1] [Mineral]"
 		],
 		"cost": 130
 	},
@@ -270,7 +290,7 @@
 		"movement": 2,
 		"rangedStrength": 15,
 		"strength": 13,
-		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		"uniques": ["Consumes [1] [Mineral]"
 		],
 		"cost": 130
 	},
@@ -281,7 +301,7 @@
 		"requiredTech": "Advanced Metallurgy",
 		"movement": 2,
 		"strength": 40,
-		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		"uniques": ["Consumes [1] [Mineral]"
 		],
 		"cost": 230
 	},
@@ -292,7 +312,20 @@
 		"movement": 2,
 		"rangedStrength": 30,
 		"strength": 20,
-		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		"uniques": ["Consumes [1] [Mineral]"
+		],
+		"cost": 230
+	},
+	{
+		"name": "Vile Impaler",
+		"uniqueTo":"The Khazra",
+		"replaces":"Elite Skirmisher",
+		"unitType": "Rogue",
+		"requiredTech": "Advanced Metallurgy",
+		"movement": 2,
+		"rangedStrength": 30,
+		"strength": 20,
+		"uniques": ["Consumes [1] [Mineral]","[+15]% Strength <when fighting in [Hill] tiles>","Earn [30]% of killed [Wounded] unit's [Cost] as [Gold]"
 		],
 		"cost": 230
 	},
@@ -304,7 +337,7 @@
 		"requiredTech": "Feudal Reformation",
 		"movement": 2,
 		"strength": 25,
-		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		"uniques": ["Consumes [1] [Mineral]"
 		],
 		"cost": 130
 	},
@@ -318,7 +351,7 @@
 		"requiredTech": "Feudal Reformation",
 		"movement": 3,
 		"strength": 25,
-		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>","[+25]% Strength <when defending>"
+		"uniques": ["Consumes [1] [Mineral]","[+25]% Strength <when defending>"
 		],
 		"cost": 130
 	},
@@ -331,7 +364,7 @@
 		"movement": 1,
 		"strength": 10,
 		"rangedStrength": 15,
-		"uniques": ["Limited to [3] per Civilization","[+200]% Strength <vs cities> <when attacking>","Only available <for [Nephalem] Civilizations>"
+		"uniques": ["Limited to [3] per Civilization","[+200]% Strength <vs cities> <when attacking>"
 		],
 		"cost": 130
 	},
@@ -344,7 +377,7 @@
 		"movement": 1,
 		"strength": 20,
 		"rangedStrength": 50,
-		"uniques": ["Limited to [3] per Civilization","[+250]% Strength <vs cities> <when attacking>","Only available <for [Nephalem] Civilizations>"],
+		"uniques": ["Limited to [3] per Civilization","[+250]% Strength <vs cities> <when attacking>"],
 		"cost": 130
 	},
 	{
@@ -354,7 +387,7 @@
 		"movement": 1,
 		"strength": 40,
 		"rangedStrength": 100,
-		"uniques": ["Limited to [3] per Civilization","[+350]% Strength <vs cities> <when attacking>","Only available <for [Nephalem] Civilizations>"],
+		"uniques": ["Limited to [3] per Civilization","[+350]% Strength <vs cities> <when attacking>"],
 		"cost": 460
 	},
 	{
@@ -365,7 +398,7 @@
 		"obsoleteTech":"Education",
 		"movement": 2,
 		"strength": 35,
-		"uniques": ["Consumes [2] [Mineral]","Only available <for [Nephalem] Civilizations>"],
+		"uniques": ["Consumes [2] [Mineral]"],
 		"cost": 230
 	},
 	{
@@ -376,7 +409,7 @@
 		"requiredTech": "Education",
 		"movement": 2,
 		"strength": 50,
-		"uniques": ["Consumes [3] [Mineral]","Only available <for [Nephalem] Civilizations>"],
+		"uniques": ["Consumes [3] [Mineral]"],
 		"cost": 130
 	},
 	{
@@ -389,7 +422,7 @@
 		"requiredTech": "Education",
 		"movement": 2,
 		"strength": 50,
-		"uniques": ["Consumes [3] [Mineral]","Only available <for [Nephalem] Civilizations>","[-10]% Strength for enemy [Military] units in adjacent [All] tiles"],
+		"uniques": ["Consumes [3] [Mineral]","[-10]% Strength for enemy [Military] units in adjacent [All] tiles"],
 		"cost": 130
 	},
 	{
@@ -398,7 +431,7 @@
 		"requiredTech": "Magical Stones",
 		"movement": 2,
 		"strength": 70,
-		"uniques": ["Consumes [5] [Mineral]","Only available <for [Nephalem] Civilizations>"],
+		"uniques": ["Consumes [5] [Mineral]"],
 		"cost": 460
 	},
 	{
@@ -409,7 +442,7 @@
 		"requiredTech": "Magical Stones",
 		"movement": 2,
 		"strength": 74,
-		"uniques": ["Consumes [5] [Mineral]","[-15]% Strength for enemy [Crusader] units in adjacent [All] tiles","Only available <for [Nephalem] Civilizations>"],
+		"uniques": ["Consumes [5] [Mineral]","[-15]% Strength for enemy [Crusader] units in adjacent [All] tiles"],
 		"cost": 460
 	},
 	{
@@ -420,7 +453,6 @@
 		"requiredTech": "Philosophy",
 		"movement": 2,
 		"strength": 16,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
 		"cost": 160
 	},
 	{
@@ -431,7 +463,6 @@
 		"requiredTech": "Fanatism",
 		"movement": 2,
 		"strength": 27,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
 		"cost": 160
 	},
 	{
@@ -442,8 +473,6 @@
 		"requiredTech": "Constitution",
 		"movement": 2,
 		"strength": 34,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"
-		],
 		"cost": 160
 	},
 	{
@@ -452,8 +481,6 @@
 		"requiredTech": "Despair",
 		"movement": 2,
 		"strength": 50,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"
-		],
 		"cost": 460
 	},
 	{
@@ -464,51 +491,79 @@
 		"requiredTech": "Despair",
 		"movement": 2,
 		"strength": 54,
-		"uniques": ["[-15]% Strength for enemy [Monk] units in adjacent [All] tiles","Only available <for [Nephalem] Civilizations>"
+		"uniques": ["[-15]% Strength for enemy [Monk] units in adjacent [All] tiles"
 		],
 		"cost": 460
 	},
+	// Ships
+	{
+		"name": "Work Boats",
+		"unitType": "Civilian Water",
+		"movement": 4,
+		"cost": 30,
+		"requiredTech": "Aquaculture & Sailing",
+		"uniques": ["Cannot enter ocean tiles <before discovering [Cartography]>", "May create improvements on water resources",
+            "Uncapturable", "Automation is a primary action"]
+	},
 	{
 		"name": "Cog",
-		"upgradesTo":"Galley",
-		"obsoleteTech":"Advanced Metallurgy",
+		"upgradesTo":"Caravel",
+		"obsoleteTech":"Cartography",
 		"unitType": "Navy",
-		"requiredTech": "Arcane Metallurgy",
+		"requiredTech": "Clinker",
+		"uniques":["Cannot enter ocean tiles <before discovering [Cartography]>"],
 		"movement": 3,
 		"strength": 40,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
 		"cost": 130
 	},
 	{
-		"name": "Galley",
-		"upgradesTo":"Carrack",
-		"obsoleteTech":"Classification",
+		"name": "Caravel",
+		"upgradesTo":"Frigate",
+		"obsoleteTech":"Rigging",
 		"unitType": "Navy",
-		"requiredTech": "Advanced Metallurgy",
+		"requiredTech": "Cartography",
 		"movement": 3,
 		"strength": 60,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
 		"cost": 230
 	},
 	{
 		"name": "Carrack",
-		"upgradesTo":"Great Ship",
-		"obsoleteTech":"Magical Stones",
+		"upgradesTo":"Frigate",
+		"obsoleteTech":"Rigging",
 		"unitType": "Navy",
-		"requiredTech": "Classification",
+		"requiredTech": "Cartography",
 		"movement": 3,
 		"strength": 80,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"uniques": ["Consumes [1] [Mineral]"],
 		"cost": 330
 	},
 	{
-		"name": "Great Ship",
+		"name": "Frigate",
+		"upgradesTo":"Galleon",
+		"obsoleteTech":"Naval Gunnery",
 		"unitType": "Navy",
-		"requiredTech": "Magical Stones",
+		"requiredTech": "Rigging",
 		"movement": 3,
-		"strength": 210,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"],
+		"strength": 110,
+		"uniques": ["Consumes [1] [Mineral]"],
 		"cost": 430
+	},
+	{
+		"name": "Galleon",
+		"unitType": "Navy",
+		"requiredTech": "Naval Gunnery",
+		"movement": 3,
+		"strength": 250,
+		"uniques": ["Consumes [1] [Mineral]","[+1] Sight","[+15]% Strength <vs cities> <when attacking>"],
+		"cost": 830
+	},
+	{
+		"name": "Merchant Ship",
+		"unitType": "Civilian Water",
+		"uniques": ["Cannot enter ocean tiles <before discovering [Cartography]>","Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence",
+            "Is part of Great Person group [Great Person]",
+			"Great Person - [Gold]", "Unbuildable", "Uncapturable"],
+		"movement": 3
 	},
 	//Barbarian
 	{
@@ -520,8 +575,6 @@
 		"unitType": "Soldier",
 		"movement": 2,
 		"strength": 6,
-		"uniques": ["Only available <for [Nephalem] Civilizations>"
-		],
 		"cost": 90
 	},
 	{
@@ -532,7 +585,7 @@
 		"requiredTech": "Advanced Metallurgy",
 		"movement": 2,
 		"strength": 40,
-		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		"uniques": ["Consumes [1] [Mineral]"
 		],
 		"cost": 230
 	},
@@ -546,7 +599,7 @@
 		"requiredTech": "Feudal Reformation",
 		"movement": 2,
 		"strength": 25,
-		"uniques": ["Consumes [1] [Mineral]","Only available <for [Nephalem] Civilizations>"
+		"uniques": ["Consumes [1] [Mineral]"
 		],
 		"cost": 130
 	},
@@ -558,7 +611,7 @@
 		"requiredTech": "Magical Stones",
 		"movement": 2,
 		"strength": 70,
-		"uniques": ["Consumes [5] [Mineral]","Only available <for [Nephalem] Civilizations>"],
+		"uniques": ["Consumes [5] [Mineral]"],
 		"cost": 460
 	}
 ]
