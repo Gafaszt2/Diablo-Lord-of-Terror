@@ -28,7 +28,7 @@
 		"outerColor": [52, 79, 64],
 		"innerColor": [225, 245, 234],
 		"uniqueName": "Jewel of Kehjistan",
-		"uniques": ["Nephalem","[+1 Science, +1 Food] in cities on [Wastes] tiles","[+1 Gold, +1 Food] from [Wastes] tiles [in all cities]"],
+		"uniques": ["[+1 Science, +1 Food] in cities on [Wastes] tiles","[+1 Gold, +1 Food] from [Wastes] tiles [in all cities]"],
 		"cities": ["Caldeum",
     "Kurast",
     "Vizjun",
@@ -61,7 +61,7 @@
 		"outerColor": [217, 116, 82],
 		"innerColor": [38, 26, 22],
 		"uniqueName": "Arcane Specialists",
-		"uniques": ["Nephalem","[+1 Gold, +1 Production] from every [Temple]","[+1 Gold] from every [Shrine]"],
+		"uniques": ["[+1 Gold, +1 Production] from every [Temple]","[+1 Gold] from every [Shrine]"],
 		"cities": ["Tristram",
     "New Tristram",
     "Monastery Pass",
@@ -94,7 +94,7 @@
 		"outerColor": [224, 201, 108],
 		"innerColor": [15, 15, 14],
 		"uniqueName": "Archery",
-		"uniques": ["Nephalem","[+15]% Strength <for [Rogue] units>"],
+		"uniques": ["[+15]% Strength <for [Rogue] units>"],
 		"cities": ["Bastion's Keep","Craterwatch","Tharn's Hold","The Frozen Rampart","Wall of Valor","Siegepoint","Arreat's Edge","Emberwatch","The Outer Ring","Frostmarch","The Iron Breach","Sentinel's Rise"],
         "spyNames": ["Leah"]
     },
@@ -122,7 +122,7 @@
 		"outerColor": [66, 82, 89],
 		"innerColor": [213, 226, 232],
 		"uniqueName": "Guardians of Mount Arreat",
-		"uniques": ["Nephalem","[+1 Faith, +1 Production] from every [Frostbite]"],
+		"uniques": ["[+1 Faith, +1 Production] from every [Frostbite]"],
 		"cities": ["Harrogath", "Sescheron", "Mount Arreat", "Westmarch Border", "Entsteig"],
         "spyNames": ["Leah"]
     },
@@ -150,9 +150,9 @@
 
 		"outerColor": [51, 41, 89],
 		"innerColor": [156, 237, 255],
-		"uniqueName": "Ascetic Discipline",
-		"uniques": ["Nephalem","[+1 Faith] from every [Forest]","[-20]% unhappiness from the number of cities"],
-		"cities": ["The Great Bough", "Sanctuary of the Leaf", "Oaken Hermitage", "Quiet Grove", "Eastern Monastery", "Exile's Refuge", "Wandering Cloister", "Whispering Woods", "Ascetic's Rest", "Hollow Oak", "Ironwood Temple", "Forgotten Grove"],
+		"uniqueName": "Ivgorod Forest",
+		"uniques": ["[+1 Faith] from every [Forest]","[-20]% unhappiness from the number of cities"],
+		"cities": ["Willowtown", "Sanctuary of the Leaf", "Oaken Hermitage", "Quiet Grove", "Eastern Monastery", "Exile's Refuge", "Wandering Cloister", "Whispering Woods", "Ascetic's Rest", "Hollow Oak", "Ironwood Temple", "Forgotten Grove"],
         "spyNames": ["Leah"]
     },
 	{
@@ -179,7 +179,7 @@
 		"outerColor": [33, 17, 17],
 		"innerColor": [255, 166, 0],
 		"uniqueName": "Sellsword Contract",
-		"uniques": ["Nephalem","[+2 Gold] from each Trade Route","[Gold] cost of purchasing [Military] units [-20]%"],
+		"uniques": ["[+2 Gold] from each Trade Route","[Gold] cost of purchasing [Military] units [-20]%"],
 		"cities": ["Iron Wolves Encampment", "Khasim Outpost", "Asheara's Camp", "Wolf's Watch", "Twin Seas Garrison", "Borderlands Hold", "Sellsword's Rest", "Haddad's Post", "Iron Fang Fort", "Eastern Bastion", "Sandstone Barracks", "Soudeh's Outpost"],
         "spyNames": ["Leah"]
     },
@@ -207,7 +207,7 @@
 		"outerColor": [25, 25, 41],
 		"innerColor": [255, 203, 107],
 		"uniqueName": "Zakarum Bastion",
-		"uniques": ["Nephalem","[+15]% Strength <for [Crusader] units>"],
+		"uniques": ["[+15]% Strength <for [Crusader] units>"],
 		"cities": ["Westmarch", "Duncraig", "Bramwell", "Kingsport", "Hillsfar", "Ransim", "Corvus", "Tauruk's Port", "Gideon's Court", "Westmarch Overlook", "The Wolf Gate", "Survivors' Enclave"],
         "spyNames": ["Leah"]
     },
@@ -236,7 +236,7 @@
 		"outerColor": [36, 21, 21],
 		"innerColor": [237, 74, 74],
 		"uniqueName": "Coven of Terror",
-		"uniques": ["Nephalem","Cannot build [Crusader] units","Cannot build [Monk] units","[+1 Production] from every [Shrine]","[+1 Faith] in cities on [Dead Fields] tiles","[+25]% Spread Religion Strength","[+20]% Production when constructing [Melee] units [in all cities]"],
+		"uniques": ["Cannot build [Crusader] units","Cannot build [Monk] units","[+1 Production] from every [Shrine]","[+1 Faith] in cities on [Dead Fields] tiles","[+25]% Spread Religion Strength","[+20]% Production when constructing [Melee] units [in all cities]"],
 		"cities": ["Chaos Sanctuary","The Black Abyss","Temple of Love","The Labyrinth","River of Flame","Hellforge","Cathedral of Tristram","City of the Damned","Plains of Despair","Outer Steppes","Pit of Acheron","Infernal Pit","Abaddon","Altar of Terror","Citadel of Dread","Spire of Terror","Chasm of Nightmares","Mefis's Sanctum","Bastion of Dread"],
         "spyNames": ["Leah"]
     },
@@ -369,7 +369,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [230, 208, 115],
 		"innerColor": [26, 24, 20],
-		"uniques":["Nephalem"],
 		"cities": ["El'ziba"]
 	},
 	{
@@ -382,7 +381,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [250, 164, 65],
 		"innerColor": [26, 24, 20],
-		"uniques":["Nephalem"],
 		"cities": ["Ascetia"]
 	},
 	{
@@ -395,7 +393,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [230, 208, 115],
 		"innerColor": [26, 24, 20],
-		"uniques":["Nephalem"],
 		"cities": ["Al-Aliesh"]
 	},
 	{
@@ -408,7 +405,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [230, 208, 115],
 		"innerColor": [26, 24, 20],
-		"uniques":["Nephalem"],
 		"cities": ["Ureh"]
 	},
 	// Dungeon
@@ -422,7 +418,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 27, 27],
 		"innerColor": [237, 52, 52],
-		"uniques":["Nephalem"],
 		"cities": ["Forgotten Tower"]
 	},
 	{
@@ -435,7 +430,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 27, 27],
 		"innerColor": [237, 132, 52],
-		"uniques":["Nephalem"],
 		"cities": ["Bregin's Folly"]
 	},
 	{
@@ -448,7 +442,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 27, 27],
 		"innerColor": [237, 52, 52],
-		"uniques":["Nephalem"],
 		"cities": ["Forgotten Tower"]
 	},
 	{
@@ -461,7 +454,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 27, 27],
 		"innerColor": [237, 132, 52],
-		"uniques":["Nephalem"],
 		"cities": ["Iron Keep"]
 	},
 	{
@@ -474,7 +466,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 27, 27],
 		"innerColor": [237, 52, 52],
-		"uniques":["Nephalem"],
 		"cities": ["Sescheron"]
 	},
 	// Necropolis
@@ -488,7 +479,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [26, 32, 38],
 		"innerColor": [52, 149, 235],
-		"uniques":["Nephalem"],
 		"cities": ["Rathma's Crypt"]
 	},
 	{
@@ -501,7 +491,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [26, 32, 38],
 		"innerColor": [52, 235, 156],
-		"uniques":["Nephalem"],
 		"cities": ["Tal Rasha's Tomb"]
 	},
 	{
@@ -514,7 +503,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [26, 32, 38],
 		"innerColor": [52, 149, 235],
-		"uniques":["Nephalem"],
 		"cities": ["Sun Mausoleum"]
 	},
 	{
@@ -527,7 +515,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [26, 32, 38],
 		"innerColor": [52, 235, 156],
-		"uniques":["Nephalem"],
 		"cities": ["Kurast Necropolis"]
 	},
 	{
@@ -540,7 +527,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [26, 32, 38],
 		"innerColor": [52, 149, 235],
-		"uniques":["Nephalem"],
 		"cities": ["Ancients Sepulcher"]
 	},
 	//
@@ -554,7 +540,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 69, 41],
 		"innerColor": [255, 255, 255],
-		"uniques":["Nephalem"],
 		"cities": ["Qasr Al-Rimal"]
 	},
 	{
@@ -567,7 +552,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 69, 41],
 		"innerColor": [221, 255, 84],
-		"uniques":["Nephalem"],
 		"cities": ["Khan Al-Ghurab"]
 	},
 	{
@@ -580,7 +564,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 69, 41],
 		"innerColor": [109, 222, 180],
-		"uniques":["Nephalem"],
 		"cities": ["Al-Mizan"]
 	},
 	{
@@ -593,7 +576,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 69, 41],
 		"innerColor": [255, 255, 255],
-		"uniques":["Nephalem"],
 		"cities": ["Qasr Al-Qamar"]
 	},
 	{
@@ -606,7 +588,6 @@
 		"defeated": "Perhaps now we will find peace in death...",
 		"outerColor": [28, 69, 41],
 		"innerColor": [221, 255, 84],
-		"uniques":["Nephalem"],
 		"cities": ["Khan Al-Nuhas"]
 	}
 	

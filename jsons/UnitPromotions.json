@@ -1,128 +1,236 @@
 [
 	{
-		"name": "Nephalem Glory I",
+		"name": "Glory I",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"uniques": ["[+15]% Strength"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Equipment I",
-		"prerequisites": ["Nephalem Glory I"],
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
+		"prerequisites": ["Glory I"],
 		"uniques": ["[+5] HP when healing <in [Foreign Land] tiles>"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Equipment II",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"prerequisites": ["Equipment I"],
 		"uniques": ["[+5] HP when healing <in [Foreign Land] tiles>"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Training I",
-		"prerequisites": ["Nephalem Glory I"],
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
+		"prerequisites": ["Glory I"],
 		"uniques": ["[+20]% XP gained from combat"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Training II",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"prerequisites": ["Training I"],
 		"uniques": ["[+20]% XP gained from combat"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
-		"name": "Nephalem Glory II",
-		"prerequisites": ["Nephalem Glory I"],
+		"name": "Endurance I",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
+		"prerequisites": ["Training II"],
+		"uniques": ["[+25]% Strength"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Armor I",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
+		"prerequisites": ["Endurance I"],
+		"uniques": ["[+15] HP when healing <in [Foreign Land] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Armor II",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
+		"prerequisites": ["Armor I"],
+		"uniques": ["[+15]% Strength <when defending>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Holy Blessing",
+		"innerColor": [104, 149, 237],
+	    "outerColor": [27, 39, 64],
+		"prerequisites": ["Endurance II"],
+		"uniques": ["[+25]% Strength <when attacking>","Heals [30] damage if it kills a unit"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Spear of Hope",
+		"innerColor": [255, 219, 41],
+	    "outerColor": [61, 52, 9],
+		"prerequisites": ["Holy Blessing"],
+		"uniques": ["[+25]% Strength <when attacking>","Heals [30] damage if it kills a unit"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Endurance II",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
+		"prerequisites": ["Endurance I"],
+		"uniques": ["[+15] HP when healing <in [Foreign Land] tiles>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Glory II",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
+		"prerequisites": ["Glory I"],
 		"uniques": ["[+15]% Strength"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Amulets I",
-		"prerequisites": ["Nephalem Glory II"],
+		"innerColor": [104, 149, 237],
+	    "outerColor": [27, 39, 64],
+		"prerequisites": ["Glory II"],
 		"uniques": ["[+15]% Strength <vs [Melee] units> <when attacking>"],
 		"unitTypes": ["Rogue","Sorcerer","Necromancer","Monk"]
     },
 	{
 		"name": "Amulets II",
+		"innerColor": [104, 149, 237],
+	    "outerColor": [27, 39, 64],
 		"prerequisites": ["Amulets I"],
 		"uniques": ["[+15]% Strength <vs [Melee] units> <when attacking>"],
 		"unitTypes": ["Rogue","Sorcerer","Necromancer","Monk"]
     },
 	{
 		"name": "Craftmanship I",
-		"prerequisites": ["Nephalem Glory II"],
+		"innerColor": [104, 149, 237],
+	    "outerColor": [27, 39, 64],
+		"prerequisites": ["Glory II"],
 		"uniques": ["[+15]% Strength <when defending>"],
 		"unitTypes": ["Barbarian","Druid","Crusader","Soldier"]
     },
 	{
 		"name": "Craftmanship II",
+		"innerColor": [104, 149, 237],
+	    "outerColor": [27, 39, 64],
 		"prerequisites": ["Craftmanship I"],
 		"uniques": ["[+15]% Strength <when defending>"],
 		"unitTypes": ["Barbarian","Druid","Crusader","Soldier"]
     },
 	{
-		"name": "Nephalem Glory III",
-		"prerequisites": ["Nephalem Glory II"],
+		"name": "Mace of Bravery",
+		"innerColor": [255, 219, 41],
+	    "outerColor": [61, 52, 9],
+		"prerequisites": ["Craftmanship II","Amulets II"],
+		"uniques": ["[+65]% Strength <when attacking> <upon conquering a city> <for [3] turns>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
+		"name": "Glory III",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
+		"prerequisites": ["Glory II"],
 		"uniques": ["[+15]% Strength"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
+		"name": "Sword of Justice",
+		"innerColor": [255, 219, 41],
+	    "outerColor": [61, 52, 9],
+		"prerequisites": ["Glory III"],
+		"uniques": ["[+35]% Strength <when attacking> <upon defeating a [Wounded] unit> <for [3] turns>"],
+		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
+    },
+	{
 		"name": "Paragon I",
-		"prerequisites": ["Nephalem Glory III"],
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
+		"prerequisites": ["Glory III"],
 		"uniques": ["[+15]% Strength"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Paragon II",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"prerequisites": ["Paragon I"],
 		"uniques": ["[+15]% Strength"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Paragon III",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"prerequisites": ["Paragon II"],
 		"uniques": ["[+15]% Strength"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Torment I",
+		"innerColor": [240, 62, 62],
+	    "outerColor": [38, 9, 9],
 		"prerequisites": ["Paragon III"],
 		"uniques": ["[+50]% Strength"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Extreme Survival I",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"uniques": ["[+15]% Strength <when fighting in [Wastes] tiles>","[+15]% Strength <when fighting in [Frostbite] tiles>","[+15]% Strength <when fighting in [Snow Biome] tiles>"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Extreme Survival II",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"prerequisites": ["Extreme Survival I"],
 		"uniques": ["[+15]% Strength <when fighting in [Wastes] tiles>","[+15]% Strength <when fighting in [Frostbite] tiles>","[+15]% Strength <when fighting in [Snow Biome] tiles>"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Barren Survival I",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"uniques": ["[+15]% Strength <when fighting in [Dead Fields] tiles>","[+15]% Strength <when fighting in [Green Fields] tiles>","[+15]% Strength <when fighting in [Shore] tiles>"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Barren Survival II",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"prerequisites": ["Barren Survival I"],
 		"uniques": ["[+15]% Strength <when fighting in [Dead Fields] tiles>","[+15]% Strength <when fighting in [Green Fields] tiles>","[+15]% Strength <when fighting in [Shore] tiles>"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Rough Terrain Survival I",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"uniques": ["[+15]% Strength <when fighting in [Lakes] tiles>","[+15]% Strength <when fighting in [Hill] tiles>","[+15]% Strength <when fighting in [Marsh] tiles>","[+15]% Strength <when fighting in [Oasis] tiles>"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{
 		"name": "Rough Terrain Survival II",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"prerequisites": ["Rough Terrain Survival I"],
 		"uniques": ["[+15]% Strength <when fighting in [Lakes] tiles>","[+15]% Strength <when fighting in [Hill] tiles>","[+15]% Strength <when fighting in [Marsh] tiles>","[+15]% Strength <when fighting in [Oasis] tiles>"],
 		"unitTypes": ["Barbarian","Rogue","Sorcerer","Necromancer","Druid","Monk","Crusader","Soldier"]
     },
 	{	
 		"name": "Unable to pillage tiles",
+		"innerColor": [154, 157, 161],
+	    "outerColor": [38, 39, 41],
 		"uniques": ["Unable to pillage tiles"]
 	}
 ]

@@ -34,6 +34,10 @@
         "movementType": "Land"
     },
     {
+        "name": "Skeleton",
+        "movementType": "Land"
+    },
+    {
         "name": "Khazra",
         "movementType": "Land"
     },
@@ -79,31 +83,31 @@
         "movementType": "Land"
     },
     {
-        "name": "Crusader", // Mid game
+        "name": "Crusader", // Mid game DONE
         "movementType": "Land"
     },
     {
-        "name": "Monk", // Base
+        "name": "Monk", // Base DONE
         "movementType": "Land"
     },
     {
-        "name": "Druid", // Advanced for DLC
+        "name": "Druid", // Advanced for DLC DONE
         "movementType": "Land"
     },
     {
-        "name": "Necromancer", // Advanced for DLC
+        "name": "Necromancer", // Advanced for DLC DONE
         "movementType": "Land"
     },
     {
-        "name": "Sorcerer",
+        "name": "Sorcerer", // DONE
         "movementType": "Land"
     },
     {
-        "name": "Rogue", // Base
+        "name": "Rogue", // Base DONE
         "movementType": "Land"
     },
     {
-        "name": "Barbarian", // Base
+        "name": "Barbarian", // Base DONE
         "movementType": "Land"
     }
 ]
